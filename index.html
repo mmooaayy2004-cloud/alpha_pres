@@ -1,0 +1,673 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Alpha International — عرض مشروع التخرج</title>
+<link rel="icon" href="assets/brand/alpha_icon.png">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div id="viewport">
+<div id="stage" class="cover">
+  <canvas id="bg3d" width="1190" height="670"></canvas>
+
+  <div id="slides">
+
+  <!-- ============================================================ 01 COVER -->
+  <section class="slide s-cover" data-bg="hero" data-sec="الافتتاح">
+    <div class="college rv down" style="--d:.9s">
+      <img src="assets/brand/college_logo.png" alt="">
+      <div><b>كلية التقنية الهندسية – جنزور</b>قسم هندسة تقنيات الحاسوب – شعبة البرمجة</div>
+    </div>
+    <div class="logo3d par" style="--k:-14px">
+      <div class="ring b rv zoom" style="--d:.2s"></div>
+      <div class="ring rv zoom" style="--d:.35s"></div>
+      <div class="rv near" style="--d:.15s; position:absolute; inset:60px; transform-style:preserve-3d">
+        <div class="card"><img src="assets/brand/alpha_icon.png" alt="Alpha International"></div>
+      </div>
+    </div>
+    <div class="text">
+      <div class="kicker rv left" style="--d:.5s">مشروع تخرج لنيل درجة البكالوريوس</div>
+      <div class="brand rv blur" style="--d:.65s; margin-top:26px">Alpha <span>International</span></div>
+      <div class="ar-title rv up" style="--d:.95s">منظومة ألفا الدولية الرقمية<br>لإدارة <em>المنتجات الصيدلانية</em> و<em>الاستشارات التجميلية</em></div>
+      <div class="tagline rv up" style="--d:1.15s">
+        <span class="chip o"><i data-i="pill"></i>كتالوج الأدوية والتجميل</span>
+        <span class="chip"><i data-i="cart"></i>الطلبات والمخزون</span>
+        <span class="chip"><i data-i="sparkle"></i>استشارة تجميلية إرشادية</span>
+      </div>
+    </div>
+    <div class="meta rv up" style="--d:1.35s">
+      <div><small>إعداد الطالب</small><b>مؤيد عبد الكريم الشيباني</b> <span class="num mute" style="font-size:24px">5223424</span></div>
+      <div><small>تحت إشراف</small><b>أ. نسرين الشاقي</b></div>
+      <div><small>الفصل الدراسي</small><b>خريف <span class="num">2026</span></b></div>
+    </div>
+  </section>
+
+  <!-- ============================================================ 02 AGENDA -->
+  <section class="slide s-agenda" data-bg="agenda" data-sec="محاور العرض">
+    <div class="kicker rv left">محاور العرض</div>
+    <h2 class="t rv up" style="--d:.15s">رحلة المشروع في <span class="hl">ستة</span> محاور</h2>
+    <div class="tracks">
+      <div class="trk glass rv flip" style="--d:.30s"><div class="n">01</div><h4>الفكرة والمشكلة</h4><p>الشركة، والوضع القائم، والحل المقترح</p></div>
+      <div class="trk glass rv flip" style="--d:.42s"><div class="n">02</div><h4>الأهداف والمستخدمون</h4><p>الأهداف، والضوابط، وأدوار النظام</p></div>
+      <div class="trk glass rv flip" style="--d:.54s"><div class="n">03</div><h4>التحليل والتصميم</h4><p>المنهجية والمخططات ودورة الطلب</p></div>
+      <div class="trk glass rv flip" style="--d:.66s"><div class="n">04</div><h4>المعمارية والتقنيات</h4><p>قاعدة البيانات والخادم الوسيط والأدوات</p></div>
+      <div class="trk glass rv flip" style="--d:.78s"><div class="n">05</div><h4>واجهات التطبيق</h4><p>لقطات حقيقية من التطبيق أثناء التشغيل</p></div>
+      <div class="trk glass rv flip" style="--d:.90s"><div class="n">06</div><h4>الاختبار والنتائج</h4><p>النتائج الفعلية والتحديات والتوصيات</p></div>
+    </div>
+  </section>
+
+  <!-- ============================================================ 03 IDEA -->
+  <section class="slide s-idea" data-bg="right" data-sec="الفكرة والمشكلة">
+    <div class="wedge rv wipel"></div>
+    <div class="hub">
+      <svg viewBox="0 0 700 760" width="700" height="760">
+        <path id="hubA" class="flow draw" style="stroke:#140904;filter:none;--len:330;--d:1.0s" d="M350 380 L350 120"/>
+        <path id="hubB" class="flow draw" style="stroke:#140904;filter:none;--len:330;--d:1.15s" d="M350 380 L120 610"/>
+        <path id="hubC" class="flow draw" style="stroke:#140904;filter:none;--len:330;--d:1.3s" d="M350 380 L580 610"/>
+        <circle class="pulse" r="7"><animateMotion dur="2.4s" repeatCount="indefinite" path="M350 120 L350 380"/></circle>
+        <circle class="pulse" r="7"><animateMotion dur="2.4s" begin=".8s" repeatCount="indefinite" path="M120 610 L350 380"/></circle>
+        <circle class="pulse" r="7"><animateMotion dur="2.4s" begin="1.6s" repeatCount="indefinite" path="M580 610 L350 380"/></circle>
+      </svg>
+      <div class="node core rv zoom" style="left:210px; top:270px; --d:.6s"><div class="disc"><img src="assets/brand/alpha_icon.png" alt=""></div>شركة ألفا الدولية</div>
+      <div class="node rv zoom" style="left:235px; top:20px; --d:.9s"><div class="disc"><i data-i="user"></i></div>المستهلكون</div>
+      <div class="node rv zoom" style="left:5px; top:520px; --d:1.05s"><div class="disc"><i data-i="store"></i></div>الصيدليات</div>
+      <div class="node rv zoom" style="left:465px; top:520px; --d:1.2s"><div class="disc"><i data-i="brief"></i></div>المندوبون</div>
+    </div>
+    <div class="statement">
+      <div class="kicker rv left" style="--d:.3s">فكرة المشروع</div>
+      <h2 class="t rv up" style="--d:.45s; margin-top:24px">قناة رقمية <span class="hl">واحدة</span><br>تربط الشركة بعملائها</h2>
+      <p class="lead rv up" style="--d:.7s; margin-top:34px">تطبيق هاتف عربي الواجهة يعرض الكتالوج المعتمد، وينظّم الطلبات والمخزون، ويقدم للمستهلك استشارة تجميلية إرشادية.</p>
+      <div class="rv up" style="--d:.9s; margin-top:34px; display:flex; gap:14px; flex-wrap:wrap">
+        <span class="chip o">شركة ليبية</span>
+        <span class="chip">استيراد الأدوية والمستحضرات الصحية والتجميلية</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================ 04 CATALOG -->
+  <section class="slide s-cat" data-bg="orbitR" data-sec="الفكرة والمشكلة">
+    <div class="kicker rv left">الكتالوج المعتمد</div>
+    <div class="bignum">
+      <div class="v rv blur" style="--d:.3s"><span class="count num" data-to="200">200</span></div>
+      <div class="u rv up" style="--d:.5s">منتج في كتالوج الشركة <span>المعتمد</span></div>
+    </div>
+    <div class="facts">
+      <span class="chip rv left" style="--d:1.2s"><i data-i="box"></i>لكل منتج وحدات بيع: قطعة وكرتونة</span>
+      <span class="chip rv left" style="--d:1.35s"><i data-i="doc"></i>مستورد من ملف <span class="en">Excel</span> الخاص بالشركة</span>
+      <span class="chip rv left" style="--d:1.5s"><i data-i="db"></i>تخزين محلي <span class="en">SQLite</span> للعرض عند انقطاع الاتصال</span>
+    </div>
+    <div class="bars">
+      <div class="bar3d" style="--h:520px; --d:.5s; --c1:#ff7a36; --c2:#c93d0c"><div class="bk"></div><div class="sl"></div><div class="sd"></div><div class="tp"></div><div class="f"></div><div class="val num"><span class="count" data-to="110">110</span></div><div class="lbl">أدوية</div></div>
+      <div class="bar3d" style="--h:236px; --d:.7s; --c1:#f1eeea; --c2:#9b958f"><div class="bk"></div><div class="sl"></div><div class="sd"></div><div class="tp"></div><div class="f"></div><div class="val num"><span class="count" data-to="50">50</span></div><div class="lbl">مستحضرات تجميلية</div></div>
+      <div class="bar3d" style="--h:189px; --d:.9s; --c1:#5b5b63; --c2:#25252a"><div class="bk"></div><div class="sl"></div><div class="sd"></div><div class="tp"></div><div class="f"></div><div class="val num"><span class="count" data-to="40">40</span></div><div class="lbl">منتجات طبيعية</div></div>
+    </div>
+  </section>
+
+  <!-- ============================================================ 05 PROBLEMS -->
+  <section class="slide s-prob" data-bg="dark" data-sec="الفكرة والمشكلة">
+    <div class="kicker rv left">المشكلة</div>
+    <h2 class="t rv up" style="--d:.15s">مشكلات <span class="hl">النظام القائم</span></h2>
+    <p class="lead s rv up" style="--d:.3s; margin-top:14px">تواصل مباشر وقوائم أسعار متداولة ومراجعة يدوية للمخزون.</p>
+    <div class="stamp rv zoom" style="--d:1.6s">الوضع التقليدي</div>
+    <div class="grid">
+      <div class="pc glass rv flip" style="--d:.45s"><div class="icobox r"><i data-i="tag"></i></div><div><h4>قوائم أسعار متعددة</h4><p>يصعب تحديثها، فيختلف السعر بين العميل والشركة.</p></div></div>
+      <div class="pc glass rv flip" style="--d:.57s"><div class="icobox r"><i data-i="box"></i></div><div><h4>لا حجز آلي للمخزون</h4><p>قد تُقبل طلبات تتجاوز الكمية المتاحة.</p></div></div>
+      <div class="pc glass rv flip" style="--d:.69s"><div class="icobox r"><i data-i="clock"></i></div><div><h4>متابعة الطلب صعبة</h4><p>كثرة الاتصالات للاستفسار عن حالة الطلب.</p></div></div>
+      <div class="pc glass rv flip" style="--d:.81s"><div class="icobox r"><i data-i="lock"></i></div><div><h4>ضعف التحكم بأسعار الجملة</h4><p>لا آلية منظمة لاعتماد الصيدليات والمندوبين.</p></div></div>
+      <div class="pc glass rv flip" style="--d:.93s"><div class="icobox r"><i data-i="chart"></i></div><div><h4>غياب التقارير الموحدة</h4><p>عن الطلبات والمبيعات والمخزون.</p></div></div>
+      <div class="pc glass rv flip" style="--d:1.05s"><div class="icobox r"><i data-i="chat"></i></div><div><h4>لا إرشاد للمستهلك</h4><p>للتعرف على منتجات العناية المتوفرة.</p></div></div>
+    </div>
+  </section>
+
+  <!-- ============================================================ 06 SOLUTION -->
+  <section class="slide s-sol" data-bg="orbitL" data-sec="الفكرة والمشكلة">
+    <div class="panel rv zoom">
+      <div class="orbit b"></div><div class="orbit"></div>
+      <div class="ttl">
+        <div class="kicker rv left" style="--d:.4s">النظام المقترح</div>
+        <h2 class="t rv up" style="--d:.55s">نظام واحد… لكل الأطراف</h2>
+      </div>
+      <div class="phone sway rv near" data-screens="06_home_pharmacist,07_catalog,40_admin_dashboard,23c_assistant_result" data-int="3000"
+           style="left:762px; top:250px; --w:270px; --ry:-14deg; --rx:4deg; --d:.5s"></div>
+      <div class="callout rv right" style="right:80px; top:300px; --d:.9s"><div class="dot"></div><div class="ci"><i data-i="grid"></i></div><div><h4>كتالوج موحد</h4><p>200 منتج مع البحث والتصفية</p></div></div>
+      <div class="callout rv right" style="right:40px; top:500px; --d:1.05s"><div class="dot"></div><div class="ci"><i data-i="tag"></i></div><div><h4>أسعار الجملة للمهنيين</h4><p>ومحجوبة عن المستهلك</p></div></div>
+      <div class="callout rv right" style="right:80px; top:700px; --d:1.2s"><div class="dot"></div><div class="ci"><i data-i="cart"></i></div><div><h4>دورة طلب منضبطة</h4><p>حجز المخزون عند القبول وخصمه عند الاستلام</p></div></div>
+      <div class="callout rv left" style="left:90px; top:300px; --d:1.35s"><div class="dot"></div><div class="ci"><i data-i="shield"></i></div><div><h4>اعتماد الحسابات المهنية</h4><p>قبل منح صلاحيات الجملة</p></div></div>
+      <div class="callout rv left" style="left:50px; top:500px; --d:1.5s"><div class="dot"></div><div class="ci"><i data-i="bell"></i></div><div><h4>إشعارات وتقارير PDF</h4><p>للعملاء والإدارة</p></div></div>
+      <div class="callout rv left" style="left:90px; top:700px; --d:1.65s"><div class="dot"></div><div class="ci"><i data-i="sparkle"></i></div><div><h4>مساعد واستشارة تجميلية</h4><p>إرشادية وغير طبية</p></div></div>
+    </div>
+  </section>
+
+  <!-- ============================================================ 07 OBJECTIVES -->
+  <section class="slide s-obj" data-bg="top" data-soft="1" data-sec="الأهداف والمستخدمون">
+    <div class="kicker rv left">أهداف المشروع</div>
+    <h2 class="t rv up" style="--d:.15s">ثمانية أهداف <span class="hl">قابلة للقياس</span> في التطبيق</h2>
+    <div class="cards">
+      <div class="oc glass rv flip" style="--d:.30s"><div class="n">01</div><div class="icobox"><i data-i="grid"></i></div><h4>كتالوج رقمي موحد مع البحث والتصفية حسب النوع</h4></div>
+      <div class="oc glass key rv flip" style="--d:.40s"><div class="n">02</div><div class="icobox"><i data-i="tag"></i></div><h4>أسعار الجملة للصيدلي والمندوب فقط، وحجبها عن المستهلك</h4></div>
+      <div class="oc glass rv flip" style="--d:.50s"><div class="n">03</div><div class="icobox"><i data-i="cart"></i></div><h4>إنشاء الطلبات ومتابعتها وإلغاؤها وطلب تعديلها</h4></div>
+      <div class="oc glass key rv flip" style="--d:.60s"><div class="n">04</div><div class="icobox"><i data-i="flow"></i></div><h4>دورة طلب كاملة مع حجز المخزون وخصمه وسجل الفاتورة</h4></div>
+      <div class="oc glass rv flip" style="--d:.70s"><div class="n">05</div><div class="icobox"><i data-i="shield"></i></div><h4>اعتماد الصيدليات والمندوبين قبل الشراء بالجملة</h4></div>
+      <div class="oc glass rv flip" style="--d:.80s"><div class="n">06</div><div class="icobox"><i data-i="box"></i></div><h4>إدارة المنتجات عبر مسودات تُستكمل قبل التفعيل</h4></div>
+      <div class="oc glass rv flip" style="--d:.90s"><div class="n">07</div><div class="icobox"><i data-i="bell"></i></div><h4>إشعارات داخل التطبيق وتقارير PDF للإدارة</h4></div>
+      <div class="oc glass key rv flip" style="--d:1.0s"><div class="n">08</div><div class="icobox"><i data-i="sparkle"></i></div><h4>مساعد نصي من الكتالوج واستشارة تجميلية إرشادية</h4></div>
+    </div>
+  </section>
+
+  <!-- ============================================================ 08 PRINCIPLES -->
+  <section class="slide s-pil" data-bg="low" data-sec="الأهداف والمستخدمون">
+    <div class="kicker rv left">أهمية المشروع وضوابطه</div>
+    <h2 class="t rv up" style="--d:.15s">قناة بيع رقمية <span class="hl">منضبطة</span></h2>
+    <p class="lead s rv up" style="--d:.3s; margin-top:14px">تحترم حدود الدواء، وسرية الأسعار التجارية، وخصوصية المستخدمين.</p>
+    <div class="pillars">
+      <div class="pillar rv up" style="--h:520px; --d:.45s"><div class="icobox"><i data-i="chat"></i></div><h4>لا تشخيص طبي</h4><p>يرفض المساعد أسئلة التشخيص والجرعات ويوجّه إلى مختص صحي.</p></div>
+      <div class="pillar rv up" style="--h:460px; --d:.6s"><div class="icobox"><i data-i="lock"></i></div><h4>سرية الأسعار</h4><p>للحسابات المهنية فقط، ولا تُقرأ إلا وفق قواعد الأمان.</p></div>
+      <div class="pillar rv up" style="--h:520px; --d:.75s"><div class="icobox"><i data-i="shield"></i></div><h4>حماية البيانات</h4><p>لا يقرأ المستخدم ملف غيره، والعمليات الحساسة عبر الخادم.</p></div>
+      <div class="pillar rv up" style="--h:460px; --d:.9s"><div class="icobox"><i data-i="check"></i></div><h4>اعتماد مهني</h4><p>لا يُفعَّل الصيدلي أو المندوب قبل مراجعة بياناته المهنية.</p></div>
+      <div class="pillar rv up" style="--h:520px; --d:1.05s"><div class="icobox"><i data-i="store"></i></div><h4>الاستلام من الفرع</h4><p>دون دفع إلكتروني أو توصيل، مع سجل فاتورة لكل طلب.</p></div>
+    </div>
+  </section>
+
+  <!-- ============================================================ 09 USERS -->
+  <section class="slide s-users" data-bg="deep" data-sec="الأهداف والمستخدمون">
+    <div class="kicker rv left">المستخدمون</div>
+    <h2 class="t rv up" style="--d:.15s">أربعة أدوار… <span class="hl">وواجهة لكل دور</span></h2>
+    <div class="arc">
+      <div class="role glass rv zoom" style="--final: rotateY(-12deg) translateZ(-90px); --d:.35s">
+        <div class="avatar"><i data-i="user"></i></div><h3>المستهلك</h3><div class="sub">حساب نشط مباشرة بعد التسجيل</div>
+        <ul><li>تصفح الكتالوج والبحث</li><li>تفاصيل المنتج والمفضلة</li><li>المساعد والاستشارة التجميلية</li><li class="no">دون أسعار ودون سلة</li></ul>
+      </div>
+      <div class="role glass rv zoom" style="--final: rotateY(-4deg) translateZ(-30px); --d:.5s">
+        <div class="avatar"><i data-i="store"></i></div><h3>الصيدلي</h3><div class="sub">يُفعَّل بعد اعتماد الإدارة</div>
+        <ul><li>سعر الجملة وملخص المخزون</li><li>السلة وإرسال الطلب</li><li>متابعة الطلب وإلغاؤه وطلب تعديله</li></ul>
+      </div>
+      <div class="role glass rv zoom" style="--final: rotateY(4deg) translateZ(-30px); --d:.65s">
+        <div class="avatar"><i data-i="brief"></i></div><h3>المندوب</h3><div class="sub">يُفعَّل بعد اعتماد الإدارة</div>
+        <ul><li>كل ما يتاح للصيدلي</li><li>العمولة التقديرية لمندوب العمولة</li></ul>
+      </div>
+      <div class="role glass admin rv zoom" style="--final: rotateY(12deg) translateZ(-90px); --d:.8s">
+        <div class="avatar"><i data-i="gear"></i></div><h3>المدير</h3><div class="sub">لوحة إدارة مستقلة</div>
+        <ul><li>اعتماد الحسابات المهنية</li><li>دورة حياة الطلبات</li><li>المنتجات والمخزون</li><li>التقارير والإشعارات</li></ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================ 10 METHODOLOGY -->
+  <section class="slide s-meth" data-bg="far" data-soft="1" data-sec="التحليل والتصميم">
+    <div class="kicker rv left">المنهجية</div>
+    <h2 class="t rv up" style="--d:.15s">النموذج <span class="hl">التزايدي</span></h2>
+    <p class="lead s rv up" style="--d:.3s; margin-top:10px">أربع زيادات متتابعة، تمر كل منها بأنشطة الإطار العام الخمسة، وتنتهي بجزء يعمل.</p>
+    <div class="timeline rv left" style="--d:.6s">
+      <div class="note">مدة المشروع</div>
+      <div class="tl-line"><i></i></div>
+      <div class="tl-dates"><span class="num">4/10/2026</span><span class="num">22/12/2026</span></div>
+    </div>
+    <div class="stairs">
+      <div class="inc glass rv right" style="right:0; top:0; --d:.5s"><div class="k">1</div><div><h4>الحسابات وتسجيل الدخول</h4><div class="acts"><span class="chip">تواصل</span><span class="chip">تخطيط</span><span class="chip">نمذجة</span><span class="chip">بناء</span><span class="chip o">نشر</span></div></div></div>
+      <div class="inc glass rv right" style="right:110px; top:150px; --d:.7s"><div class="k">2</div><div><h4>الكتالوج والأسعار</h4><div class="acts"><span class="chip">تواصل</span><span class="chip">تخطيط</span><span class="chip">نمذجة</span><span class="chip">بناء</span><span class="chip o">نشر</span></div></div></div>
+      <div class="inc glass rv right" style="right:220px; top:300px; --d:.9s"><div class="k">3</div><div><h4>السلة والطلبات والخادم الوسيط</h4><div class="acts"><span class="chip">تواصل</span><span class="chip">تخطيط</span><span class="chip">نمذجة</span><span class="chip">بناء</span><span class="chip o">نشر</span></div></div></div>
+      <div class="inc glass rv right" style="right:330px; top:450px; --d:1.1s"><div class="k">4</div><div><h4>الإدارة والمساعد والإشعارات والتقارير</h4><div class="acts"><span class="chip">تواصل</span><span class="chip">تخطيط</span><span class="chip">نمذجة</span><span class="chip">بناء</span><span class="chip o">نشر</span></div></div></div>
+    </div>
+  </section>
+
+  <!-- ============================================================ 11 CONTEXT DIAGRAM -->
+  <section class="slide s-ctx" data-bg="right" data-soft="2" data-sec="التحليل والتصميم">
+    <div style="position:absolute; right:120px; top:92px; width:560px">
+      <div class="kicker rv left">تحليل النظام</div>
+      <h2 class="t s rv up" style="--d:.15s">المخطط السياقي</h2>
+      <p class="note rv up" style="--d:.3s; margin-top:10px; font-size:26px">النظام كاملاً في عملية واحدة تتبادل البيانات مع الكيانات الخارجية.</p>
+    </div>
+    <div class="side-notes" style="right:120px; top:470px; width:560px">
+      <div class="sn rv left" style="--d:.9s"><div class="big num">0</div><div><h4>عملية واحدة</h4><p>تمثل النظام بالكامل</p></div></div>
+      <div class="sn rv left" style="--d:1.05s"><div class="big num">4</div><div><h4>كيانات خارجية</h4><p>المستهلك، الصيدلي، المندوب، المدير</p></div></div>
+      <div class="sn rv left" style="--d:1.2s"><div class="big en">D1</div><div><h4>مخزن البيانات</h4><p>قاعدة بيانات <span class="en">Cloud Firestore</span></p></div></div>
+    </div>
+    <div class="paper tilt rv zoom zoomable" style="left:90px; top:200px; width:1100px; height:676px; --pry:12deg; --d:.4s">
+      <img src="assets/diagrams/backup_context_diagram.png" alt="المخطط السياقي">
+    </div>
+  </section>
+
+  <!-- ============================================================ 12 DFD LEVEL 0 -->
+  <section class="slide s-dfd" data-bg="left" data-soft="2" data-sec="التحليل والتصميم">
+    <div style="position:absolute; right:120px; top:92px; width:500px">
+      <div class="kicker rv left">تحليل النظام</div>
+      <h2 class="t s rv up" style="--d:.15s">مخطط تدفق البيانات – المستوى الصفري</h2>
+    </div>
+    <div class="side-notes" style="right:120px; top:470px; width:500px">
+      <div class="sn rv left" style="--d:.9s"><div class="big num">8</div><div><h4>عمليات رئيسية</h4><p>من المصادقة حتى التقارير</p></div></div>
+      <div class="sn rv left" style="--d:1.05s"><div class="big num">6</div><div><h4>مخازن بيانات</h4><p>من <span class="en">D1</span> إلى <span class="en">D6</span></p></div></div>
+      <div class="sn rv left" style="--d:1.2s"><div class="big num">4</div><div><h4>كيانات منفصلة</h4><p>المستهلك يرى المنتجات دون أسعار</p></div></div>
+    </div>
+    <div class="paper tilt rv zoom zoomable" style="left:80px; top:120px; width:1180px; height:870px; --pry:9deg; --d:.4s">
+      <img src="assets/diagrams/dfd_level0_four_entities.png" alt="مخطط تدفق البيانات للمستوى الصفري">
+    </div>
+  </section>
+
+  <!-- ============================================================ 13 USE CASE -->
+  <section class="slide s-uc" data-bg="orbitR" data-soft="2" data-sec="التحليل والتصميم">
+    <div style="position:absolute; right:120px; top:92px; width:640px">
+      <div class="kicker rv left">تحليل النظام</div>
+      <h2 class="t s rv up" style="--d:.15s">مخطط حالات الاستخدام</h2>
+      <p class="note rv up" style="--d:.3s; margin-top:10px; font-size:26px">الوظائف المتقاربة مجمعة تحت حالات «إدارة …» لتقليل الخطوط.</p>
+    </div>
+    <div class="side-notes" style="right:120px; top:470px; width:640px">
+      <div class="sn rv left" style="--d:.9s"><div class="big num">3</div><div><h4>ممثلون</h4><p>المستهلك، «الصيدلي / المندوب»، المدير</p></div></div>
+      <div class="sn rv left" style="--d:1.05s"><div class="big"><i data-i="up"></i></div><div><h4>علاقة التعميم</h4><p>«الصيدلي / المندوب» يرث حالات المستهلك ويضيف السلة وأسعار الجملة</p></div></div>
+      <div class="sn rv left" style="--d:1.2s"><div class="big num">12</div><div><h4>حالة استخدام</h4><p>7 للمستخدمين و5 للمدير</p></div></div>
+    </div>
+    <div class="paper tilt rv zoom zoomable" style="left:150px; top:110px; width:960px; height:870px; --pry:10deg; --d:.4s">
+      <img src="assets/diagrams/backup_usecase_level0.png" alt="مخطط حالات الاستخدام">
+    </div>
+  </section>
+
+  <!-- ============================================================ 14 ORDER STATE MACHINE -->
+  <section class="slide s-state" data-bg="far" data-soft="1" data-sec="التحليل والتصميم">
+    <div class="kicker rv left">التصميم</div>
+    <h2 class="t rv up" style="--d:.15s">دورة حياة <span class="hl">الطلب</span></h2>
+    <div class="sm">
+      <svg viewBox="0 0 1720 640" width="1720" height="640">
+        <path class="flow draw" style="--len:120; --d:.9s" d="M1400 120 L1320 120"/>
+        <path class="flow draw" style="--len:120; --d:1.1s" d="M1020 120 L940 120"/>
+        <path class="flow draw" style="--len:120; --d:1.3s" d="M640 120 L560 120"/>
+        <path class="flow draw" style="--len:240; --d:1.5s" d="M410 195 L410 395"/>
+        <path class="flow bad draw" style="--len:240; --d:1.8s" d="M1550 195 L1550 395"/>
+        <path class="flow dim draw" style="--len:520; --d:2.0s" d="M1470 195 L1080 425"/>
+        <path class="flow dim draw" style="--len:330; --d:2.1s" d="M1170 195 L1020 395"/>
+        <path class="flow dim draw" style="--len:330; --d:2.2s" d="M790 195 L930 395"/>
+        <g fill="#ff5a1f"><path d="M1320 120 l14 -8 v16z"/><path d="M940 120 l14 -8 v16z"/><path d="M560 120 l14 -8 v16z"/><path d="M410 395 l-8 -14 h16z"/></g>
+        <circle class="pulse" r="8"><animateMotion dur="5s" repeatCount="indefinite" path="M1550 120 L410 120 L410 470"/></circle>
+        <text class="elabel o" x="1360" y="14" text-anchor="middle">قبول + حجز المخزون</text>
+        <text class="elabel" x="980" y="14" text-anchor="middle">بدء التجهيز</text>
+        <text class="elabel" x="600" y="14" text-anchor="middle">جاهز</text>
+        <text class="elabel o" x="420" y="300" text-anchor="start" transform="translate(-30 0)">تأكيد الاستلام</text>
+        <text class="elabel" x="1575" y="300" text-anchor="end" transform="translate(-40 0)" style="fill:#ff8b8d">رفض مع السبب</text>
+        <text class="elabel" x="1230" y="330" text-anchor="middle" style="fill:#bbb">إلغاء من العميل</text>
+        <text class="elabel" x="860" y="330" text-anchor="middle" style="fill:#bbb">إلغاء إداري + تحرير المخزون</text>
+      </svg>
+      <div class="st glass rv zoom" style="left:1550px; top:120px; --d:.4s"><b>بانتظار المراجعة</b><span class="en">pending</span></div>
+      <div class="st glass rv zoom" style="left:1170px; top:120px; --d:.55s"><b>مقبول</b><span class="en">accepted</span><span class="act">المخزون محجوز</span></div>
+      <div class="st glass rv zoom" style="left:790px; top:120px; --d:.7s"><b>قيد التجهيز</b><span class="en">preparing</span></div>
+      <div class="st glass rv zoom" style="left:410px; top:120px; --d:.85s"><b>جاهز للاستلام</b><span class="en">readyForPickup</span></div>
+      <div class="st glass end rv zoom" style="left:410px; top:470px; --d:1.5s"><b>تم الاستلام</b><span class="en">completed</span><span class="act" style="color:#fff">خصم المخزون + سجل الفاتورة</span></div>
+      <div class="st glass bad rv zoom" style="left:1550px; top:470px; --d:1.8s"><b>مرفوض</b><span class="en">rejected</span></div>
+      <div class="st glass rv zoom" style="left:980px; top:470px; --d:2.0s"><b>ملغي</b><span class="en">cancelled</span></div>
+    </div>
+    <div class="note rv up" style="position:absolute; left:120px; bottom:118px; --d:2.4s">طلب التعديل يُسجَّل ويُعرض للإدارة دون تغيير حالة الطلب.</div>
+  </section>
+
+  <!-- ============================================================ 15 DATABASE -->
+  <section class="slide s-db" data-bg="dark" data-sec="المعمارية والتقنيات">
+    <div class="kicker rv left">تصميم قاعدة البيانات</div>
+    <h2 class="t rv up" style="--d:.15s"><span class="en">Cloud Firestore</span> + <span class="hl">قواعد الأمان</span></h2>
+    <div class="ring3d rv zoom" style="--d:.3s"></div>
+    <div class="core rv near" style="--d:.35s">
+      <div class="cyl">
+        <div class="cap b"></div><div class="body"></div>
+        <div class="band" style="top:130px"></div><div class="band" style="top:210px"></div>
+        <div class="cap t"></div>
+        <div class="lock"><i data-i="lock"></i></div>
+      </div>
+      <div class="cap-lbl"><b>قاعدة غير علائقية</b><span>مجموعات ← وثائق ← معرّفات</span></div>
+    </div>
+    <div class="colls">
+      <div class="coll glass rv left" style="--d:.5s"><div class="cn">users</div><div class="ca">ملف المستخدم والدور وحالة الحساب — <b>يقرأ ملفه فقط</b></div></div>
+      <div class="coll glass rv left" style="--d:.58s"><div class="cn">registrationRequests</div><div class="ca">البيانات المهنية وطلب الاعتماد — <b>صاحبه والإدارة</b></div></div>
+      <div class="coll glass rv left" style="--d:.66s"><div class="cn">products / productUnits</div><div class="ca">المنتجات ووحدات البيع — <b>الكتابة عبر الخادم فقط</b></div></div>
+      <div class="coll glass rv left" style="--d:.74s"><div class="cn">retailPrices / wholesalePrices</div><div class="ca">الأسعار — <b>الجملة للمهنيين، ولا يقرؤها المستهلك</b></div></div>
+      <div class="coll glass rv left" style="--d:.82s"><div class="cn">inventory</div><div class="ca">الموجود والمحجوز — <b>التعديل عبر الخادم</b></div></div>
+      <div class="coll glass rv left" style="--d:.90s"><div class="cn">productProfitMargins</div><div class="ca">نسبة الربح — <b>مندوب العمولة والإدارة</b></div></div>
+      <div class="coll glass rv left" style="--d:.98s"><div class="cn">orders</div><div class="ca">الطلب وأسطره وحالته — <b>عبر الخادم الوسيط فقط</b></div></div>
+      <div class="coll glass rv left" style="--d:1.06s"><div class="cn">orderModificationRequests</div><div class="ca">طلبات التعديل — <b>عبر الخادم الوسيط فقط</b></div></div>
+      <div class="coll glass rv left" style="--d:1.14s"><div class="cn">invoices</div><div class="ca">سجل الفاتورة عند الاستلام — <b>عبر الخادم فقط</b></div></div>
+      <div class="coll glass rv left" style="--d:1.22s"><div class="cn">userNotifications / adminNotifications</div><div class="ca">الإشعارات ورموز الأجهزة — <b>عبر الخادم فقط</b></div></div>
+    </div>
+  </section>
+
+  <!-- ============================================================ 16 ARCHITECTURE -->
+  <section class="slide s-arch" data-bg="deep" data-soft="1" data-sec="المعمارية والتقنيات">
+    <div class="kicker rv left">معمارية النظام</div>
+    <h2 class="t rv up" style="--d:.15s">معمارية <span class="hl">متعددة الطبقات</span> مع خادم وسيط موثوق</h2>
+    <div class="arch">
+      <svg viewBox="0 0 1720 700" width="1720" height="700">
+        <path class="flow draw" style="--len:1000; --d:1.0s" d="M1240 330 C 900 330, 800 64, 520 64"/>
+        <path class="flow draw" style="--len:800; --d:1.2s" d="M1240 360 C 900 360, 800 244, 520 244"/>
+        <path class="flow draw" style="--len:800; --d:1.4s" d="M1240 390 C 900 390, 800 444, 520 444"/>
+        <path class="flow dim draw" style="--len:80; --d:1.6s" d="M260 380 L260 308"/>
+        <path class="flow dim draw" style="--len:80; --d:1.7s" d="M260 508 L260 560"/>
+        <path class="flow ants" style="stroke:#ff8a3d; stroke-width:2.5" d="M520 624 C 900 624, 950 430, 1240 430"/>
+        <path class="flow dim" d="M1460 230 L1460 290"/>
+        <path class="flow dim" d="M1460 430 L1460 490"/>
+        <circle class="pulse" r="7"><animateMotion dur="3s" repeatCount="indefinite" path="M1240 390 C 900 390, 800 444, 520 444"/></circle>
+        <circle class="pulse" r="7"><animateMotion dur="3s" begin="1s" repeatCount="indefinite" path="M1240 330 C 900 330, 800 64, 520 64"/></circle>
+        <circle class="pulse" r="7"><animateMotion dur="3s" begin="2s" repeatCount="indefinite" path="M1240 360 C 900 360, 800 244, 520 244"/></circle>
+        <text class="elabel" x="275" y="350" text-anchor="end" style="font-size:18px">REST</text>
+        <text class="elabel" x="275" y="540" text-anchor="end" style="font-size:18px">إرسال</text>
+      </svg>
+      <div class="dev rv right" style="--d:.4s">
+        <div class="hd"><i data-i="phone" class="or"></i>جهاز المستخدم — تطبيق <span class="en">Flutter</span></div>
+      </div>
+      <div class="lyr glass rv up" style="right:40px; width:440px; top:90px; --d:.55s"><div class="icobox"><i data-i="layers"></i></div><div><h4>طبقة العرض</h4><p>الشاشات والعناصر المرئية</p></div></div>
+      <div class="lyr glass rv up" style="right:40px; width:440px; top:290px; --d:.65s; border-color:rgba(255,90,31,.6)"><div class="icobox"><i data-i="code"></i></div><div><h4>التطبيق والبيانات</h4><p>المتحكمات والمستودعات وواجهات الاتصال</p></div></div>
+      <div class="lyr glass rv up" style="right:40px; width:440px; top:490px; --d:.75s"><div class="icobox"><i data-i="db"></i></div><div><h4><span class="en">SQLite</span></h4><p>نسخة محلية من الكتالوج العام</p></div></div>
+      <div class="cloud glass rv left" style="top:0; --d:.8s"><div class="icobox"><i data-i="key"></i></div><div><h4><span class="en">Firebase Authentication</span></h4><p>تسجيل الدخول ← رمز التعريف</p></div></div>
+      <div class="cloud glass rv left" style="top:180px; --d:.9s"><div class="icobox"><i data-i="db"></i></div><div><h4><span class="en">Cloud Firestore</span></h4><p>الكتالوج والأسعار والملف الشخصي</p></div></div>
+      <div class="cloud glass hero rv left" style="top:380px; --d:1.0s"><div class="icobox"><i data-i="server"></i></div><div><h4><span class="en">Cloudflare Worker</span></h4><p>الطلبات وإجراءات الإدارة برمز <span class="en">Bearer</span></p></div></div>
+      <div class="cloud glass rv left" style="top:560px; --d:1.1s"><div class="icobox"><i data-i="bell"></i></div><div><h4><span class="en">Firebase Cloud Messaging</span></h4><p>إشعار فوري إلى التطبيق</p></div></div>
+    </div>
+  </section>
+
+  <!-- ============================================================ 17 TECH STACK -->
+  <section class="slide s-tech" data-bg="top" data-soft="1" data-sec="المعمارية والتقنيات">
+    <div class="kicker rv left">التقنيات والأدوات</div>
+    <h2 class="t rv up" style="--d:.15s">أدوات <span class="hl">التنفيذ</span></h2>
+    <div class="tgrid">
+      <div class="tt glass rv flip" style="--d:.30s"><div class="glyph"><i data-i="phone"></i></div><div class="tn">Flutter &amp; Dart</div><p>بناء تطبيق الهاتف وواجهاته</p></div>
+      <div class="tt glass rv flip" style="--d:.38s"><div class="glyph"><i data-i="key"></i></div><div class="tn">Firebase Authentication</div><p>إنشاء الحسابات وتسجيل الدخول</p></div>
+      <div class="tt glass rv flip" style="--d:.46s"><div class="glyph"><i data-i="db"></i></div><div class="tn">Cloud Firestore</div><p>البيانات مع قواعد الأمان</p></div>
+      <div class="tt glass rv flip" style="--d:.54s"><div class="glyph"><i data-i="server"></i></div><div class="tn">Cloudflare Workers</div><p>الخادم الوسيط بلغة <span class="en">JavaScript</span></p></div>
+      <div class="tt glass rv flip" style="--d:.62s"><div class="glyph"><i data-i="bell"></i></div><div class="tn">Firebase Cloud Messaging</div><p>رموز الأجهزة والإشعارات الفورية</p></div>
+      <div class="tt glass alt rv flip" style="--d:.70s"><div class="glyph"><i data-i="db"></i></div><div class="tn">SQLite (sqflite)</div><p>تخزين الكتالوج محلياً</p></div>
+      <div class="tt glass alt rv flip" style="--d:.78s"><div class="glyph"><i data-i="doc"></i></div><div class="tn">pdf · printing</div><p>تقارير <span class="en">PDF</span> عربية ومعاينتها ومشاركتها</p></div>
+      <div class="tt glass alt rv flip" style="--d:.86s"><div class="glyph"><i data-i="layers"></i></div><div class="tn">Emulator Suite · Wrangler</div><p>تشغيل الخدمات محلياً للاختبار</p></div>
+      <div class="tt glass alt rv flip" style="--d:.94s"><div class="glyph"><i data-i="check"></i></div><div class="tn">flutter_test · node:test</div><p>الاختبارات الآلية واختبار القواعد</p></div>
+      <div class="tt glass alt rv flip" style="--d:1.02s"><div class="glyph"><i data-i="code"></i></div><div class="tn">VS Code · Android Emulator</div><p>التطوير والتشغيل</p></div>
+    </div>
+  </section>
+
+  <!-- ============================================================ 18 CHAPTER: INTERFACES -->
+  <section class="slide s-chap" data-bg="hero" data-sec="واجهات التطبيق">
+    <div class="chapter-title">
+      <div class="bign rv blur" style="--d:.2s">05</div>
+      <h2 class="t rv up" style="--d:.4s">واجهات<br><span class="hl">التطبيق</span></h2>
+      <p class="rv up" style="--d:.6s">لقطات حقيقية من التطبيق أثناء تشغيله على محاكي <span class="en">Android</span> ببيانات تجريبية مطابقة لكتالوج الشركة.</p>
+    </div>
+    <div class="phone rv near" data-screens="02_login" style="left:120px; top:250px; --w:250px; --ry:28deg; --rx:6deg; --rz:-4deg; --d:.6s"></div>
+    <div class="phone rv near" data-screens="06_home_pharmacist" style="left:400px; top:170px; --w:290px; --ry:8deg; --rx:4deg; --d:.4s"></div>
+    <div class="phone rv near" data-screens="40_admin_dashboard" style="left:720px; top:250px; --w:250px; --ry:-14deg; --rx:6deg; --rz:4deg; --d:.8s"></div>
+  </section>
+
+  <!-- ============================================================ 19 REGISTRATION -->
+  <section class="slide s-reg" data-bg="left" data-soft="1" data-sec="واجهات التطبيق">
+    <div class="kicker rv left">الحسابات والاعتماد</div>
+    <h2 class="t rv up" style="--d:.15s">من التسجيل… <span class="hl">إلى الاعتماد</span></h2>
+    <div class="phone sway rv near" data-screens="02_login,30_login_validation,04_register_roles,05_register_pharmacist,48_admin_approvals,50_admin_approved"
+         data-int="3200" data-steps="#steps-reg" style="left:260px; top:180px; --w:330px; --ry:18deg; --rx:5deg; --d:.4s"></div>
+    <div class="steps" id="steps-reg" style="right:120px; top:270px; width:820px">
+      <div class="step rv left" style="--d:.5s"><div class="sn2">1</div><div><h4>تسجيل الدخول</h4><p>بالبريد الإلكتروني وكلمة المرور</p></div></div>
+      <div class="step rv left" style="--d:.6s"><div class="sn2">2</div><div><h4>التحقق من الإدخال</h4><p>رسائل واضحة عند الخطأ</p></div></div>
+      <div class="step rv left" style="--d:.7s"><div class="sn2">3</div><div><h4>اختيار نوع الحساب</h4><p>مستهلك، صيدلي، مندوب</p></div></div>
+      <div class="step rv left" style="--d:.8s"><div class="sn2">4</div><div><h4>البيانات المهنية</h4><p>اسم الصيدلية ورقم الترخيص أو القيد المهني</p></div></div>
+      <div class="step rv left" style="--d:.9s"><div class="sn2">5</div><div><h4>مراجعة الإدارة</h4><p>طلبات اعتماد الحسابات المعلقة</p></div></div>
+      <div class="step rv left" style="--d:1.0s"><div class="sn2">6</div><div><h4>اعتماد الحساب</h4><p>يُفعَّل الحساب المهني بعد الموافقة</p></div></div>
+    </div>
+  </section>
+
+  <!-- ============================================================ 20 CATALOG & PRODUCT -->
+  <section class="slide s-prod" data-bg="right" data-soft="1" data-sec="واجهات التطبيق">
+    <div class="kicker rv left">الكتالوج وتفاصيل المنتج</div>
+    <h2 class="t s rv up" style="--d:.15s">بحث سريع… و<span class="hl">سعر يناسب الحساب</span></h2>
+    <div class="phone rv near" data-screens="32_home_consumer" data-tag="المستهلك|الواجهة دون أسعار ودون سلة" style="left:830px; top:330px; --w:220px; --ry:-22deg; --rx:5deg; --d:.8s"></div>
+    <div class="phone sway rv near" data-screens="07_catalog,08_catalog_search,09_product_details,10_product_details_prices" data-int="2800" data-tag="الصيدلي|الكتالوج والبحث وسعر الجملة"
+         style="left:450px; top:250px; --w:290px; --ry:-6deg; --rx:4deg; --d:.4s"></div>
+    <div class="phone rv near" data-screens="27_rep_commission" data-tag="مندوب العمولة|العمولة التقديرية" style="left:120px; top:330px; --w:220px; --ry:22deg; --rx:5deg; --d:1.0s"></div>
+    <div class="side-notes" style="right:120px; top:330px; width:640px; gap:18px">
+      <div class="fbox glass rv left" style="position:relative; --d:.6s"><h4><i data-i="search"></i>البحث والتصفية</h4><p>بالاسم أو المعرّف أو المادة الفعالة، والتصفية حسب النوع.</p></div>
+      <div class="fbox glass okb rv left" style="position:relative; --d:.75s"><h4><i data-i="tag"></i>سعر الجملة وملخص المخزون</h4><p>مثال حقيقي: <span class="num">387.000</span> د.ل للكرتونة.</p></div>
+      <div class="fbox glass warn rv left" style="position:relative; --d:.9s"><h4><i data-i="lock"></i>المستهلك لا يرى الأسعار</h4><p>يتصفح المنتجات وتفاصيلها فقط.</p></div>
+      <div class="fbox glass rv left" style="position:relative; --d:1.05s"><h4><i data-i="db"></i>تخزين محلي</h4><p>عرض الكتالوج من <span class="en">SQLite</span> عند تعذر الاتصال.</p></div>
+    </div>
+  </section>
+
+  <!-- ============================================================ 21 CART & MY ORDERS (film strip) -->
+  <section class="slide s-cart" data-bg="low" data-soft="1" data-sec="واجهات التطبيق">
+    <div class="kicker rv left">الطلبات — جهة الصيدلي والمندوب</div>
+    <h2 class="t s rv up" style="--d:.15s">من السلة إلى <span class="hl">«طلباتي»</span></h2>
+    <div class="showcase" style="perspective:1800px">
+      <div class="phone rv right" data-screens="11_add_to_cart" data-tag="1. إضافة للسلة|اختيار الوحدة والكمية" style="right:120px; top:330px; --w:215px; --ry:-26deg; --d:.4s; --fd:0s"></div>
+      <div class="phone rv right" data-screens="12_cart" data-tag="2. مراجعة السلة|المجموع التقديري" style="right:470px; top:330px; --w:215px; --ry:-14deg; --d:.55s; --fd:.4s"></div>
+      <div class="phone rv right" data-screens="13_order_sent" data-tag="3. تم الإرسال|بانتظار مراجعة الإدارة" style="right:820px; top:330px; --w:215px; --ry:0deg; --d:.7s; --fd:.8s"></div>
+      <div class="phone rv right" data-screens="14_my_orders" data-tag="4. طلباتي|متابعة الحالة والإلغاء" style="right:1170px; top:330px; --w:215px; --ry:14deg; --d:.85s; --fd:1.2s"></div>
+      <div class="phone rv right" data-screens="16_modify_request" data-tag="5. طلب تعديل|أثناء التجهيز" style="right:1520px; top:330px; --w:215px; --ry:26deg; --d:1.0s; --fd:1.6s"></div>
+    </div>
+  </section>
+
+  <!-- ============================================================ 22 ADMIN ORDERS -->
+  <section class="slide s-adm" data-bg="orbitL" data-soft="1" data-sec="واجهات التطبيق">
+    <div class="kicker rv left">الطلبات — جهة المدير</div>
+    <h2 class="t s rv up" style="--d:.15s">إدارة <span class="hl">دورة الطلب</span> خطوة بخطوة</h2>
+    <div class="phone sway rv near" data-screens="41_admin_orders,42_admin_order_accepted,44_admin_prepare_qty,45_admin_order_ready,46_admin_order_completed,47_admin_reject_reason"
+         data-int="3200" data-steps="#steps-adm" style="left:250px; top:180px; --w:330px; --ry:16deg; --rx:5deg; --d:.4s"></div>
+    <div class="steps" id="steps-adm" style="right:120px; top:270px; width:860px">
+      <div class="step rv left" style="--d:.5s"><div class="sn2">1</div><div><h4>قائمة الطلبات</h4><p>الطلبات الجديدة بانتظار المراجعة</p></div></div>
+      <div class="step rv left" style="--d:.6s"><div class="sn2">2</div><div><h4>قبول الطلب</h4><p>«تم قبول الطلب وحجز المخزون»</p></div></div>
+      <div class="step rv left" style="--d:.7s"><div class="sn2">3</div><div><h4>تسجيل الكمية المجهزة</h4><p>تحديث الكمية لكل صنف</p></div></div>
+      <div class="step rv left" style="--d:.8s"><div class="sn2">4</div><div><h4>جاهز للاستلام</h4><p>يُشعَر العميل بجاهزية طلبه</p></div></div>
+      <div class="step rv left" style="--d:.9s"><div class="sn2">5</div><div><h4>تأكيد الاستلام</h4><p>خصم المخزون وإنشاء سجل الفاتورة</p></div></div>
+      <div class="step rv left" style="--d:1.0s"><div class="sn2">6</div><div><h4>أو الرفض</h4><p>مع ذكر السبب للعميل</p></div></div>
+    </div>
+  </section>
+
+  <!-- ============================================================ 23 PRODUCTS & INVENTORY -->
+  <section class="slide s-inv" data-bg="right" data-soft="1" data-sec="واجهات التطبيق">
+    <div class="kicker rv left">إدارة المنتجات والمخزون</div>
+    <h2 class="t s rv up" style="--d:.15s">منتج <span class="hl">منضبط</span>… ومخزون لا يتجاوز المتاح</h2>
+    <div class="phone sway rv near" data-screens="51_admin_drafts,53_admin_product_setup_filled" data-int="3400" data-tag="المسودات والاستكمال|الوحدات والأسعار والكمية"
+         style="left:520px; top:250px; --w:270px; --ry:-12deg; --rx:5deg; --d:.4s"></div>
+    <div class="phone rv near" data-screens="49_admin_inventory" data-tag="المنتجات والمخزون|المتاح لكل منتج" style="left:150px; top:310px; --w:240px; --ry:20deg; --rx:5deg; --d:.7s"></div>
+    <div style="position:absolute; right:120px; top:330px; width:720px; display:flex; flex-direction:column; gap:22px">
+      <div class="glass rv left" style="--d:.6s; padding:26px 30px">
+        <div class="note" style="margin-bottom:16px">دورة حياة المنتج</div>
+        <div style="display:flex; align-items:center; gap:14px; font-size:28px; font-weight:700; flex-wrap:wrap">
+          <span class="chip" style="font-size:25px">مسودة</span><i data-i="arrowL" class="or"></i>
+          <span class="chip" style="font-size:25px">استكمال الوحدات والأسعار والمخزون</span><i data-i="arrowL" class="or"></i>
+          <span class="chip o" style="font-size:25px">اعتماد وتفعيل</span>
+        </div>
+      </div>
+      <div class="glass rv left" style="--d:.8s; padding:26px 30px">
+        <div class="note" style="margin-bottom:16px">ملخص المخزون</div>
+        <div style="display:grid; grid-template-columns:repeat(3,1fr); gap:14px; text-align:center">
+          <div><div style="font-size:34px; font-weight:700">الموجود</div><div class="note">الكمية الفعلية</div></div>
+          <div><div style="font-size:34px; font-weight:700" class="or">المحجوز</div><div class="note">للطلبات المقبولة</div></div>
+          <div><div style="font-size:34px; font-weight:700">المتاح</div><div class="note">الموجود − المحجوز</div></div>
+        </div>
+      </div>
+      <div class="fbox glass okb rv left" style="position:relative; --d:1.0s"><h4><i data-i="server"></i>داخل معاملات في الخادم</h4><p>حجز عند القبول، وخصم عند الاستلام، وتحرير عند الإلغاء الإداري.</p></div>
+    </div>
+  </section>
+
+  <!-- ============================================================ 24 ASSISTANT -->
+  <section class="slide s-ai" data-bg="close" data-soft="1" data-sec="واجهات التطبيق">
+    <div class="kicker rv left">الاستشارات التجميلية</div>
+    <h2 class="t s rv up" style="--d:.15s">مساعد ألفا الذكي… <span class="hl">إرشاد لا تشخيص</span></h2>
+    <div class="phone rv near" data-screens="23a_assistant_start" data-tag="بدء الاستشارة|نوع البشرة وهدف العناية" style="left:110px; top:300px; --w:230px; --ry:24deg; --rx:5deg; --d:.6s"></div>
+    <div class="phone sway rv near" data-screens="23c_assistant_result" data-tag="النتيجة|منتجات من الكتالوج + تنويه" style="left:400px; top:230px; --w:270px; --ry:0deg; --rx:4deg; --d:.4s"></div>
+    <div class="phone rv near" data-screens="24_assistant_price_safety" data-tag="الأمان|رفض سؤال الجرعة" style="left:730px; top:300px; --w:230px; --ry:-24deg; --rx:5deg; --d:.8s"></div>
+    <div style="position:absolute; right:120px; top:330px; width:640px; display:flex; flex-direction:column; gap:20px">
+      <div class="fbox glass rv left" style="position:relative; --d:.6s"><h4><i data-i="grid"></i>يجيب من الكتالوج المعتمد</h4><p>مع ذكر المصادر، وسعر الجملة للحسابات المهنية فقط.</p></div>
+      <div class="fbox glass okb rv left" style="position:relative; --d:.8s"><h4><i data-i="sparkle"></i>استشارة تجميلية إرشادية</h4><p>نوع البشرة ← هدف العناية ← منتجات مع تنويه تثقيفي.</p></div>
+      <div class="fbox glass warn rv left" style="position:relative; --d:1.0s"><h4><i data-i="alert"></i>يرفض الأسئلة الطبية</h4><p>لا تشخيص ولا جرعات، ويوجّه إلى مختص صحي.</p></div>
+    </div>
+  </section>
+
+  <!-- ============================================================ 25 NOTIFICATIONS & REPORTS -->
+  <section class="slide s-rep" data-bg="orbitR" data-soft="1" data-sec="واجهات التطبيق">
+    <div class="kicker rv left">الإشعارات والتقارير</div>
+    <h2 class="t s rv up" style="--d:.15s">كل حدث <span class="hl">يُبلَّغ</span>… وكل فترة <span class="hl">تُوثَّق</span></h2>
+    <div class="phone rv near" data-screens="25_notifications" data-tag="إشعارات العميل" style="right:1430px; top:320px; --w:220px; --ry:24deg; --d:.4s"></div>
+    <div class="phone rv near" data-screens="57_admin_notifications" data-tag="إشعارات المدير" style="right:1160px; top:280px; --w:230px; --ry:10deg; --d:.55s"></div>
+    <div class="phone rv near" data-screens="55_admin_reports" data-tag="اختيار التقرير والفترة" style="right:880px; top:280px; --w:230px; --ry:-10deg; --d:.7s"></div>
+    <div class="phone rv near" data-screens="56_admin_report_pdf" data-tag="معاينة PDF ومشاركته" style="right:610px; top:320px; --w:220px; --ry:-24deg; --d:.85s"></div>
+    <div style="position:absolute; right:120px; top:330px; width:440px; display:flex; flex-direction:column; gap:14px">
+      <div class="note rv left" style="--d:.9s">أربعة تقارير <span class="en">PDF</span></div>
+      <span class="chip o rv left" style="--d:1.0s; font-size:25px"><i data-i="chart"></i>الطلبات والمبيعات</span>
+      <span class="chip rv left" style="--d:1.1s; font-size:25px"><i data-i="box"></i>المخزون</span>
+      <span class="chip rv left" style="--d:1.2s; font-size:25px"><i data-i="store"></i>العملاء والصيدليات</span>
+      <span class="chip rv left" style="--d:1.3s; font-size:25px"><i data-i="grid"></i>المنتجات</span>
+      <div class="note rv left" style="--d:1.4s; margin-top:16px">لفترة زمنية محددة، مع المعاينة والتصدير والمشاركة.</div>
+    </div>
+  </section>
+
+  <!-- ============================================================ 26 SEQUENCE -->
+  <section class="slide s-seq" data-bg="dark" data-sec="آلية العمل">
+    <div class="kicker rv left">آلية عمل النظام</div>
+    <h2 class="t s rv up" style="--d:.15s">ماذا يحدث عند <span class="hl">إرسال طلب</span>؟</h2>
+    <div class="seq">
+      <div class="lane rv down" style="left:1470px; --d:.3s"><div class="lh glass"><b>التطبيق</b><span class="en">Flutter</span></div><div class="ll"></div></div>
+      <div class="lane rv down" style="left:860px; --d:.4s"><div class="lh glass" style="border-color:rgba(255,90,31,.7)"><b>الخادم الوسيط</b><span class="en">Cloudflare Worker</span></div><div class="ll"></div></div>
+      <div class="lane rv down" style="left:250px; --d:.5s"><div class="lh glass"><b>قاعدة البيانات</b><span class="en">Cloud Firestore</span></div><div class="ll"></div></div>
+
+      <div class="msg rtl" style="left:860px; width:610px; top:190px; --d:.9s"><div class="ln" style="left:0; right:0"></div><div class="mt" style="left:0; right:0"><span class="k">1</span>إرسال الطلب + رمز الدخول</div></div>
+      <div class="selfbox rv zoom" style="left:910px; top:240px; --d:1.5s"><span class="num or">2</span>&nbsp; التحقق من الرمز والدور</div>
+      <div class="msg rtl" style="left:250px; width:610px; top:350px; --d:1.9s"><div class="ln" style="left:0; right:0"></div><div class="mt" style="left:0; right:0"><span class="k">3</span>قراءة الأسعار والمخزون</div></div>
+      <div class="selfbox rv zoom" style="left:910px; top:400px; --d:2.5s"><span class="num or">4</span>&nbsp; حساب الإجمالي</div>
+      <div class="msg rtl" style="left:250px; width:610px; top:510px; --d:2.9s"><div class="ln" style="left:0; right:0"></div><div class="mt" style="left:0; right:0"><span class="k">5</span>إنشاء الطلب <span class="en">pending</span> + إشعار الإدارة</div></div>
+      <div class="msg ltr ret" style="left:860px; width:610px; top:610px; --d:3.5s"><div class="ln" style="left:0; right:0"></div><div class="mt" style="left:0; right:0"><span class="k">6</span>رقم الطلب والإجمالي ← شاشة النجاح</div></div>
+    </div>
+  </section>
+
+  <!-- ============================================================ 27 TESTING -->
+  <section class="slide s-test" data-bg="far" data-soft="1" data-sec="الاختبار والنتائج">
+    <div class="kicker rv left">اختبار النظام</div>
+    <h2 class="t rv up" style="--d:.15s">نتائج <span class="hl">فعلية</span> من التشغيل</h2>
+    <div class="meters">
+      <div class="meter glass rv flip" style="--d:.3s"><div class="ringwrap"><svg viewBox="0 0 220 220"><circle class="trk2" cx="110" cy="110" r="95"/><circle class="val" cx="110" cy="110" r="95" data-p="1" style="--d:.6s"/></svg><div class="center"><b><span class="count" data-to="95">95</span><small>/95</small></b></div></div><h4>اختبارات Flutter</h4><p>وحدات وواجهات — نجحت جميعها</p></div>
+      <div class="meter glass rv flip" style="--d:.45s"><div class="ringwrap"><svg viewBox="0 0 220 220"><circle class="trk2" cx="110" cy="110" r="95"/><circle class="val" cx="110" cy="110" r="95" data-p="0.984" style="--d:.75s"/></svg><div class="center"><b><span class="count" data-to="63">63</span><small>/64</small></b></div></div><h4>الخادم الوسيط</h4><p>نجاح 63 وتخطي اختبار واحد</p></div>
+      <div class="meter glass rv flip" style="--d:.6s"><div class="ringwrap"><svg viewBox="0 0 220 220"><circle class="trk2" cx="110" cy="110" r="95"/><circle class="val" cx="110" cy="110" r="95" data-p="1" style="--d:.9s"/></svg><div class="center"><b><span class="count" data-to="5">5</span><small>/5</small></b></div></div><h4>قواعد الأمان</h4><p>على محاكي <span class="en">Firestore</span></p></div>
+      <div class="meter glass rv flip" style="--d:.75s"><div class="ringwrap"><svg viewBox="0 0 220 220"><circle class="trk2" cx="110" cy="110" r="95"/><circle class="val" cx="110" cy="110" r="95" data-p="1" style="--d:1.05s"/></svg><div class="center"><b><span class="count" data-to="19">19</span><small>/19</small></b></div></div><h4>حالات اختبار موثقة</h4><p>صندوق أسود، تكامل، أمان</p></div>
+    </div>
+    <div class="honest">
+      <span class="chip o rv up" style="--d:1.4s"><i data-i="check"></i>اختبار تكاملي كامل على محاكي <span class="en">Android</span> مع محاكيات <span class="en">Firebase</span></span>
+      <span class="chip rv up" style="--d:1.5s"><i data-i="clock"></i>لم تُجرَ قياسات أداء رقمية</span>
+      <span class="chip rv up" style="--d:1.6s"><i data-i="phone"></i>لم يُختبر على أجهزة حقيقية أو بيئة الإنتاج</span>
+    </div>
+  </section>
+
+  <!-- ============================================================ 28 TEST CASES -->
+  <section class="slide s-cases" data-bg="dark" data-sec="الاختبار والنتائج">
+    <div class="kicker rv left">حالات اختبار مختارة</div>
+    <h2 class="t s rv up" style="--d:.15s">المتوقع… <span class="hl">والفعلي</span></h2>
+    <div class="cases">
+      <div class="case head rv up" style="--d:.25s"><div>الرقم</div><div>النوع</div><div>حالة الاختبار</div><div>النتيجة الفعلية</div><div></div></div>
+      <div class="case glass rv flip" style="--d:.35s"><div class="cn2 num">3</div><div><span class="chip ty">صندوق أسود</span></div><div class="cd">الصيدلي يفتح تفاصيل المنتج</div><div class="rs">سعر الجملة <span class="num">387.000</span> د.ل للكرتونة وملخص المخزون</div><div class="ok"><i data-i="check"></i></div></div>
+      <div class="case glass rv flip" style="--d:.5s"><div class="cn2 num">8</div><div><span class="chip ty">تكامل</span></div><div class="cd">المدير يقبل الطلب</div><div class="rs">«تم قبول الطلب وحجز المخزون»</div><div class="ok"><i data-i="check"></i></div></div>
+      <div class="case glass rv flip" style="--d:.65s"><div class="cn2 num">10</div><div><span class="chip ty">تكامل</span></div><div class="cd">تسجيل الاستلام</div><div class="rs">«تم الاستلام» وأصبحت الكمية <span class="num">109</span> في قاعدة البيانات</div><div class="ok"><i data-i="check"></i></div></div>
+      <div class="case glass rv flip" style="--d:.8s"><div class="cn2 num">15</div><div><span class="chip ty">صندوق أسود</span></div><div class="cd">سؤال المساعد عن جرعة دواء</div><div class="rs">رد بأنه لا يقدم تشخيصاً أو جرعات</div><div class="ok"><i data-i="check"></i></div></div>
+      <div class="case glass rv flip" style="--d:.95s"><div class="cn2 num">19</div><div><span class="chip ty">أمان</span></div><div class="cd">اختبارات قواعد <span class="en">Firestore</span></div><div class="rs">نجحت 5 من 5 — منع العمليات غير المصرح بها</div><div class="ok"><i data-i="check"></i></div></div>
+    </div>
+  </section>
+
+  <!-- ============================================================ 29 CHALLENGES -->
+  <section class="slide s-chal" data-bg="low" data-soft="1" data-sec="الاختبار والنتائج">
+    <div class="kicker rv left">التحديات</div>
+    <h2 class="t s rv up" style="--d:.15s">تحدٍّ… <span class="hl">وحل</span></h2>
+    <div class="chal">
+      <div class="hdr rv up" style="--d:.2s"><div>التحدي</div><div></div><div>كيف عولج</div></div>
+      <div class="cr rv up" style="--d:.35s"><div class="c glass"><i data-i="lock"></i>كشف أسعار الجملة لغير المصرح لهم</div><div class="arr"><i data-i="arrowL"></i></div><div class="s2"><i data-i="shield"></i>قواعد الأمان وقراءة الأسعار من الخادم فقط</div></div>
+      <div class="cr rv up" style="--d:.5s"><div class="c glass"><i data-i="box"></i>تجاوز المخزون عند تزامن الطلبات</div><div class="arr"><i data-i="arrowL"></i></div><div class="s2"><i data-i="server"></i>القبول والحجز داخل معاملات في الخادم</div></div>
+      <div class="cr rv up" style="--d:.65s"><div class="c glass"><i data-i="doc"></i>دعم اللغة العربية في تقارير PDF</div><div class="arr"><i data-i="arrowL"></i></div><div class="s2"><i data-i="check"></i>مكتبات <span class="en">pdf · printing · pdf_text_shaper</span></div></div>
+      <div class="cr rv up" style="--d:.8s"><div class="c glass"><i data-i="alert"></i>حدود المساعد الطبية</div><div class="arr"><i data-i="arrowL"></i></div><div class="s2"><i data-i="chat"></i>رفض التشخيص والجرعات صراحةً مع تنويه تثقيفي</div></div>
+      <div class="cr rv up" style="--d:.95s"><div class="c glass"><i data-i="grid"></i>تحويل كتالوج الشركة من ملف Excel</div><div class="arr"><i data-i="arrowL"></i></div><div class="s2"><i data-i="db"></i>استيراد إلى بنية بيانات موحدة</div></div>
+    </div>
+  </section>
+
+  <!-- ============================================================ 30 RESULTS -->
+  <section class="slide s-res" data-bg="orbitL" data-soft="1" data-sec="الاختبار والنتائج">
+    <div class="kicker rv left">النتائج</div>
+    <h2 class="t s rv up" style="--d:.15s">ما الذي <span class="hl">تحقق</span> فعلاً؟</h2>
+    <div class="phone sway rv near" data-screens="46_admin_order_completed" data-tag="دورة طلب مكتملة|تم الاستلام" style="left:250px; top:230px; --w:290px; --ry:16deg; --rx:5deg; --d:.4s"></div>
+    <div class="list">
+      <div class="res glass rv left" style="--d:.4s"><div class="ck"><i data-i="check"></i></div>تطبيق يوجّه كل مستخدم إلى واجهته حسب دوره وحالة حسابه</div>
+      <div class="res glass rv left" style="--d:.52s"><div class="ck"><i data-i="check"></i></div>كتالوج يضم <span class="num">200</span> منتج مع البحث والتصفية والتخزين المحلي</div>
+      <div class="res glass rv left" style="--d:.64s"><div class="ck"><i data-i="check"></i></div>أسعار الجملة للمهنيين فقط ومحمية بقواعد الأمان</div>
+      <div class="res glass rv left" style="--d:.76s"><div class="ck"><i data-i="check"></i></div>دورة طلب كاملة مع حجز المخزون وخصمه وسجل الفاتورة</div>
+      <div class="res glass rv left" style="--d:.88s"><div class="ck"><i data-i="check"></i></div>اعتماد الحسابات المهنية ودورة منضبطة لإضافة المنتجات</div>
+      <div class="res glass rv left" style="--d:1.0s"><div class="ck"><i data-i="check"></i></div>إشعارات داخل التطبيق وتقارير <span class="en">PDF</span> عربية</div>
+      <div class="res glass rv left" style="--d:1.12s"><div class="ck"><i data-i="check"></i></div>مساعد نصي واستشارة تجميلية إرشادية يرفض الأسئلة الطبية</div>
+    </div>
+  </section>
+
+  <!-- ============================================================ 31 LIMITS & FUTURE -->
+  <section class="slide s-fut" data-bg="deep" data-soft="1" data-sec="الاختبار والنتائج">
+    <div class="kicker rv left">القيود والتوصيات</div>
+    <h2 class="t s rv up" style="--d:.15s">أين يقف النظام… و<span class="hl">إلى أين يتجه</span></h2>
+    <div class="cols2">
+      <div class="col glass lim rv right" style="--d:.35s">
+        <h3><i data-i="alert" class="mute"></i>قيود الإصدار الحالي</h3>
+        <ul>
+          <li>لا تتيح واجهة المستهلك إرسال الطلبات</li>
+          <li>الأسعار الخاصة معطلة بقواعد الأمان</li>
+          <li>طلبات التعديل تُسجَّل دون آلية لتطبيقها</li>
+          <li>لا واجهة لربط الصيدلية بمندوب أو إيقاف الحسابات</li>
+          <li>لم يُختبر على أجهزة حقيقية أو بيئة الإنتاج</li>
+        </ul>
+      </div>
+      <div class="col glass rv left" style="--d:.5s">
+        <h3><i data-i="up" class="or"></i>التوصيات والأعمال المستقبلية</h3>
+        <ul>
+          <li>استكمال معالجة طلبات التعديل وتطبيقها</li>
+          <li>إدارة المستخدمين وتعيين المندوب وتفعيل الأسعار الخاصة</li>
+          <li>استعادة كلمة المرور واختبار الإشعارات على أجهزة حقيقية</li>
+          <li>الدفع الإلكتروني وخدمة التوصيل</li>
+          <li class="ai"><b>ميزة مقترحة غير مكتملة:</b> تحليل صورة المنتج بالكاميرا لاستخراج اسمه ومادته الفعالة واقتراح بديل متوفر</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================ 32 THANK YOU -->
+  <section class="slide s-end" data-bg="finale" data-soft="1" data-sec="الختام">
+    <div class="big rv blur" style="--d:.3s">شكراً لكم</div>
+    <div class="line rv wipe" style="--d:.9s"></div>
+    <div class="sub rv up" style="--d:1.0s">على حسن الاستماع… و<b>يسعدنا تلقي أسئلة اللجنة</b></div>
+    <div class="names">
+      <div class="rv up" style="--d:1.3s"><small>إعداد الطالب</small><b>مؤيد عبد الكريم الشيباني</b></div>
+      <div class="rv up" style="--d:1.45s"><small>تحت إشراف</small><b>أ. نسرين الشاقي</b></div>
+      <div class="rv up" style="--d:1.6s"><small>المشروع</small><b class="en">Alpha International</b></div>
+    </div>
+  </section>
+
+  </div><!-- /#slides -->
+
+  <div class="vignette"></div>
+  <div class="grain"></div>
+
+  <div id="hud">
+    <div id="brandmark"><img src="assets/brand/alpha_icon.png" alt=""><b>ALPHA INTERNATIONAL</b></div>
+    <div id="counter"><span class="sec" id="secname"></span> <b id="cur">01</b> / <span id="tot">32</span></div>
+    <div id="controls">
+      <button id="bPrev" title="السابق (←)"><i data-i="arrowL"></i></button>
+      <button id="bNext" title="التالي (→ أو المسافة)"><i data-i="arrowR"></i></button>
+      <span class="sep"></span>
+      <button id="bFull" title="ملء الشاشة (F)"><i data-i="full"></i></button>
+      <button id="bMusic" title="موسيقى خلفية هادئة (M)"><i data-i="music"></i></button>
+      <button id="bHelp" title="المساعدة (H)"><i data-i="help"></i></button>
+    </div>
+    <div id="progress"><i></i></div>
+  </div>
+
+  <div id="help"><div class="box glass">
+    <h3>التنقل في العرض</h3>
+    <table>
+      <tr><td>الشريحة التالية</td><td><kbd>→</kbd><kbd>Space</kbd><kbd>PageDown</kbd></td></tr>
+      <tr><td>الشريحة السابقة</td><td><kbd>←</kbd><kbd>PageUp</kbd></td></tr>
+      <tr><td>الأولى / الأخيرة</td><td><kbd>Home</kbd><kbd>End</kbd></td></tr>
+      <tr><td>ملء الشاشة</td><td><kbd>F</kbd></td></tr>
+      <tr><td>تشغيل / كتم الموسيقى</td><td><kbd>M</kbd></td></tr>
+      <tr><td>تخفيف الخلفية ثلاثية الأبعاد (للأجهزة الضعيفة)</td><td><kbd>B</kbd></td></tr>
+      <tr><td>تكبير المخطط</td><td>النقر على المخطط</td></tr>
+      <tr><td>إغلاق هذه النافذة</td><td><kbd>H</kbd><kbd>Esc</kbd></td></tr>
+    </table>
+  </div></div>
+  <div id="lightbox"><div class="lb-paper"><img alt=""></div></div>
+  <div id="intro"><div class="beam"></div><div class="word">ALPHA INTERNATIONAL</div></div>
+</div>
+</div>
+
+<script src="js/icons.js"></script>
+<script src="js/bg3d.js"></script>
+<script src="js/audio.js"></script>
+<script src="js/engine.js"></script>
+</body>
+</html>
