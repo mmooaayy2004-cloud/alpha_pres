@@ -6,6 +6,15 @@
 <title>Alpha International — عرض مشروع التخرج</title>
 <link rel="icon" href="assets/brand/alpha_icon.png">
 <link rel="stylesheet" href="css/style.css">
+
+  <style>
+    .s-users .arc { gap: 30px; left: 60px; right: 60px; }
+    .s-users .role { width: 320px; height: 610px; padding: 30px 24px; }
+    .s-users .role h3 { font-size: 38px; }
+    .s-users .role .sub { font-size: 20px; }
+    .s-users .role li { font-size: 22px; }
+    .s-fut .col li { font-size: 23px; }
+  </style>
 </head>
 <body>
 <div id="viewport">
@@ -38,7 +47,7 @@
       </div>
     </div>
     <div class="meta rv up" style="--d:1.35s">
-      <div><small>إعداد الطالب</small><b>مؤيد عبد الكريم الشيباني</b> <span class="num mute" style="font-size:24px">5223424</span></div>
+      <div><small>إعداد الطالب</small><b>مؤيد عبد الكريم الشيباني</b><span class="regno">رقم القيد: <span class="num">5223424</span></span></div>
       <div><small>تحت إشراف</small><b>أ. نسرين الشاقي</b></div>
       <div><small>الفصل الدراسي</small><b>خريف <span class="num">2026</span></b></div>
     </div>
@@ -53,7 +62,7 @@
       <div class="trk glass rv flip" style="--d:.42s"><div class="n">02</div><h4>الأهداف والمستخدمون</h4><p>الأهداف، والضوابط، وأدوار النظام</p></div>
       <div class="trk glass rv flip" style="--d:.54s"><div class="n">03</div><h4>التحليل والتصميم</h4><p>المنهجية والمخططات ودورة الطلب</p></div>
       <div class="trk glass rv flip" style="--d:.66s"><div class="n">04</div><h4>المعمارية والتقنيات</h4><p>قاعدة البيانات والخادم الوسيط والأدوات</p></div>
-      <div class="trk glass rv flip" style="--d:.78s"><div class="n">05</div><h4>واجهات التطبيق</h4><p>لقطات حقيقية من التطبيق أثناء التشغيل</p></div>
+      <div class="trk glass rv flip" style="--d:.78s"><div class="n">05</div><h4>واجهات التطبيق</h4><p>لقطات حقيقية من التطبيق ونسخة الويب</p></div>
       <div class="trk glass rv flip" style="--d:.90s"><div class="n">06</div><h4>الاختبار والنتائج</h4><p>النتائج الفعلية والتحديات والتوصيات</p></div>
     </div>
   </section>
@@ -173,23 +182,27 @@
   <!-- ============================================================ 09 USERS -->
   <section class="slide s-users" data-bg="deep" data-sec="الأهداف والمستخدمون">
     <div class="kicker rv left">المستخدمون</div>
-    <h2 class="t rv up" style="--d:.15s">أربعة أدوار… <span class="hl">وواجهة لكل دور</span></h2>
+    <h2 class="t rv up" style="--d:.15s">خمسة أدوار… <span class="hl">وواجهة لكل دور</span></h2>
     <div class="arc">
-      <div class="role glass rv zoom" style="--final: rotateY(-12deg) translateZ(-90px); --d:.35s">
+      <div class="role glass rv zoom" style="--final: rotateY(-9deg) translateZ(-60px); --d:.35s">
         <div class="avatar"><i data-i="user"></i></div><h3>المستهلك</h3><div class="sub">حساب نشط مباشرة بعد التسجيل</div>
-        <ul><li>تصفح الكتالوج والبحث</li><li>تفاصيل المنتج والمفضلة</li><li>المساعد والاستشارة التجميلية</li><li class="no">دون أسعار ودون سلة</li></ul>
+        <ul><li>تصفح الكتالوج والبحث</li><li>تفاصيل المنتج والمفضلة</li><li>المساعد والتعرف على المنتج بالصورة</li><li class="no">دون أسعار ودون سلة</li></ul>
       </div>
-      <div class="role glass rv zoom" style="--final: rotateY(-4deg) translateZ(-30px); --d:.5s">
+      <div class="role glass rv zoom" style="--final: rotateY(-4deg) translateZ(-25px); --d:.5s">
         <div class="avatar"><i data-i="store"></i></div><h3>الصيدلي</h3><div class="sub">يُفعَّل بعد اعتماد الإدارة</div>
         <ul><li>سعر الجملة وملخص المخزون</li><li>السلة وإرسال الطلب</li><li>متابعة الطلب وإلغاؤه وطلب تعديله</li></ul>
       </div>
-      <div class="role glass rv zoom" style="--final: rotateY(4deg) translateZ(-30px); --d:.65s">
+      <div class="role glass rv zoom" style="--final: rotateY(0deg) translateZ(0px); --d:.65s">
         <div class="avatar"><i data-i="brief"></i></div><h3>المندوب</h3><div class="sub">يُفعَّل بعد اعتماد الإدارة</div>
         <ul><li>كل ما يتاح للصيدلي</li><li>العمولة التقديرية لمندوب العمولة</li></ul>
       </div>
-      <div class="role glass admin rv zoom" style="--final: rotateY(12deg) translateZ(-90px); --d:.8s">
+      <div class="role glass rv zoom" style="--final: rotateY(4deg) translateZ(-25px); --d:.8s">
+        <div class="avatar"><i data-i="box"></i></div><h3>الموظف</h3><div class="sub">يُنشئ المدير حسابه</div>
+        <ul><li>إجراءات الطلب: قبول، رفض، تجهيز، جاهز، تسليم</li><li>عرض المخزون والأسعار للقراءة فقط</li><li>الإشعارات</li></ul>
+      </div>
+      <div class="role glass admin rv zoom" style="--final: rotateY(9deg) translateZ(-60px); --d:.95s">
         <div class="avatar"><i data-i="gear"></i></div><h3>المدير</h3><div class="sub">لوحة إدارة مستقلة</div>
-        <ul><li>اعتماد الحسابات المهنية</li><li>دورة حياة الطلبات</li><li>المنتجات والمخزون</li><li>التقارير والإشعارات</li></ul>
+        <ul><li>كل ما يتاح للموظف</li><li>اعتماد الحسابات المهنية وإدارة الحسابات</li><li>إضافة المنتجات وصورها وتفعيلها</li><li>تقارير PDF</li></ul>
       </div>
     </div>
   </section>
@@ -199,10 +212,18 @@
     <div class="kicker rv left">المنهجية</div>
     <h2 class="t rv up" style="--d:.15s">النموذج <span class="hl">التزايدي</span></h2>
     <p class="lead s rv up" style="--d:.3s; margin-top:10px">أربع زيادات متتابعة، تمر كل منها بأنشطة الإطار العام الخمسة، وتنتهي بجزء يعمل.</p>
-    <div class="timeline rv left" style="--d:.6s">
-      <div class="note">مدة المشروع</div>
-      <div class="tl-line"><i></i></div>
-      <div class="tl-dates"><span class="num">4/10/2026</span><span class="num">22/12/2026</span></div>
+    <div class="tl9 glass rv left" style="--d:.5s">
+      <div class="tlh"><b>الخط الزمني لمراحل المشروع</b><span>الزمن الفعلي · <span class="num">4/10/2026</span> – <span class="num">22/12/2026</span></span></div>
+      <div class="tlr rv left" style="--d:0.50s"><div class="tln"><b>الدراسة وجمع المتطلبات</b><span class="dr">من <span class="num">4/10</span> إلى <span class="num">16/10</span></span></div><div class="tlt"><i style="right:0.0%; width:16.2%; --d:0.80s"></i></div></div>
+      <div class="tlr rv left" style="--d:0.62s"><div class="tln"><b>التحليل</b><span class="dr">من <span class="num">14/10</span> إلى <span class="num">27/10</span></span></div><div class="tlt"><i style="right:12.5%; width:17.5%; --d:0.92s"></i></div></div>
+      <div class="tlr rv left" style="--d:0.74s"><div class="tln"><b>التصميم</b><span class="dr">من <span class="num">22/10</span> إلى <span class="num">4/11</span></span></div><div class="tlt"><i style="right:22.5%; width:17.5%; --d:1.04s"></i></div></div>
+      <div class="tlr rv left isinc" style="--d:0.86s"><div class="tln"><b>الزيادة 1: الحسابات وتسجيل الدخول</b><span class="dr">من <span class="num">1/11</span> إلى <span class="num">11/11</span></span></div><div class="tlt"><i style="right:35.0%; width:13.8%; --d:1.16s"></i></div></div>
+      <div class="tlr rv left isinc" style="--d:0.98s"><div class="tln"><b>الزيادة 2: الكتالوج والأسعار</b><span class="dr">من <span class="num">9/11</span> إلى <span class="num">22/11</span></span></div><div class="tlt"><i style="right:45.0%; width:17.5%; --d:1.28s"></i></div></div>
+      <div class="tlr rv left isinc" style="--d:1.10s"><div class="tln"><b>الزيادة 3: السلة والطلبات والخادم الوسيط</b><span class="dr">من <span class="num">19/11</span> إلى <span class="num">4/12</span></span></div><div class="tlt"><i style="right:57.5%; width:20.0%; --d:1.40s"></i></div></div>
+      <div class="tlr rv left isinc" style="--d:1.22s"><div class="tln"><b>الزيادة 4: الإدارة والمساعد والإشعارات</b><span class="dr">من <span class="num">1/12</span> إلى <span class="num">13/12</span></span></div><div class="tlt"><i style="right:72.5%; width:16.2%; --d:1.52s"></i></div></div>
+      <div class="tlr rv left" style="--d:1.34s"><div class="tln"><b>الاختبار</b><span class="dr">من <span class="num">12/11</span> إلى <span class="num">18/12</span></span></div><div class="tlt"><i style="right:48.8%; width:46.2%; --d:1.64s"></i></div></div>
+      <div class="tlr rv left" style="--d:1.46s"><div class="tln"><b>التوثيق وكتابة التقرير</b><span class="dr">من <span class="num">5/12</span> إلى <span class="num">22/12</span></span></div><div class="tlt"><i style="right:77.5%; width:22.5%; --d:1.76s"></i></div></div>
+      <div class="tlx"><span class="num">4/10</span><span class="num">1/11</span><span class="num">1/12</span><span class="num">22/12</span></div>
     </div>
     <div class="stairs">
       <div class="inc glass rv right" style="right:0; top:0; --d:.5s"><div class="k">1</div><div><h4>الحسابات وتسجيل الدخول</h4><div class="acts"><span class="chip">تواصل</span><span class="chip">تخطيط</span><span class="chip">نمذجة</span><span class="chip">بناء</span><span class="chip o">نشر</span></div></div></div>
@@ -221,27 +242,28 @@
     </div>
     <div class="side-notes" style="right:120px; top:470px; width:560px">
       <div class="sn rv left" style="--d:.9s"><div class="big num">0</div><div><h4>عملية واحدة</h4><p>تمثل النظام بالكامل</p></div></div>
-      <div class="sn rv left" style="--d:1.05s"><div class="big num">4</div><div><h4>كيانات خارجية</h4><p>المستهلك، الصيدلي، المندوب، المدير</p></div></div>
-      <div class="sn rv left" style="--d:1.2s"><div class="big en">D1</div><div><h4>مخزن البيانات</h4><p>قاعدة بيانات <span class="en">Cloud Firestore</span></p></div></div>
+      <div class="sn rv left" style="--d:1.05s"><div class="big num">6</div><div><h4>كيانات خارجية</h4><p>المستهلك، الصيدلي، المندوب، الموظف، المدير، مواقع المصنّعين الرسمية</p></div></div>
+      <div class="sn rv left" style="--d:1.2s"><div class="big"><i data-i="lock"></i></div><div><h4>دون أسعار للمستهلك</h4><p>تُعرض أسعار الجملة للصيدلي والمندوب فقط</p></div></div>
     </div>
-    <div class="paper tilt rv zoom zoomable" style="left:90px; top:200px; width:1100px; height:676px; --pry:12deg; --d:.4s">
-      <img src="assets/diagrams/backup_context_diagram.png" alt="المخطط السياقي">
+    <div class="paper tilt rv zoom zoomable" style="left:90px; top:220px; width:1100px; height:632px; --pry:12deg; --d:.4s">
+      <img src="assets/diagrams/dfd_context.png" alt="المخطط السياقي">
     </div>
   </section>
 
-  <!-- ============================================================ 12 DFD LEVEL 0 -->
+  <!-- ============================================================ 12 ACTIVITY DIAGRAM -->
   <section class="slide s-dfd" data-bg="left" data-soft="2" data-sec="التحليل والتصميم">
     <div style="position:absolute; right:120px; top:92px; width:500px">
       <div class="kicker rv left">تحليل النظام</div>
-      <h2 class="t s rv up" style="--d:.15s">مخطط تدفق البيانات – المستوى الصفري</h2>
+      <h2 class="t s rv up" style="--d:.15s">مخطط النشاط – إرسال طلب</h2>
+      <p class="note rv up" style="--d:.3s; margin-top:10px; font-size:24px">من اختيار المنتج حتى إنشاء الطلب بانتظار المراجعة.</p>
     </div>
     <div class="side-notes" style="right:120px; top:470px; width:500px">
-      <div class="sn rv left" style="--d:.9s"><div class="big num">8</div><div><h4>عمليات رئيسية</h4><p>من المصادقة حتى التقارير</p></div></div>
-      <div class="sn rv left" style="--d:1.05s"><div class="big num">6</div><div><h4>مخازن بيانات</h4><p>من <span class="en">D1</span> إلى <span class="en">D6</span></p></div></div>
-      <div class="sn rv left" style="--d:1.2s"><div class="big num">4</div><div><h4>كيانات منفصلة</h4><p>المستهلك يرى المنتجات دون أسعار</p></div></div>
+      <div class="sn rv left" style="--d:.9s"><div class="big num">3</div><div><h4>مسارات</h4><p>المستخدم، التطبيق، الخادم الوسيط</p></div></div>
+      <div class="sn rv left" style="--d:1.05s"><div class="big"><i data-i="lock"></i></div><div><h4>تحقق في الخادم</h4><p>الرمز والدور وحالة الحساب، ثم الأسعار والمخزون من الخادم</p></div></div>
+      <div class="sn rv left" style="--d:1.2s"><div class="big en">ID</div><div><h4>منع التكرار</h4><p>معرّف <span class="en">clientRequestId</span> يمنع إنشاء الطلب مرتين</p></div></div>
     </div>
-    <div class="paper tilt rv zoom zoomable" style="left:80px; top:120px; width:1180px; height:870px; --pry:9deg; --d:.4s">
-      <img src="assets/diagrams/dfd_level0_four_entities.png" alt="مخطط تدفق البيانات للمستوى الصفري">
+    <div class="paper tilt rv zoom zoomable" style="left:200px; top:110px; width:860px; height:884px; --pry:10deg; --d:.4s">
+      <img src="assets/diagrams/act_order.png" alt="مخطط النشاط لإرسال الطلب">
     </div>
   </section>
 
@@ -250,15 +272,15 @@
     <div style="position:absolute; right:120px; top:92px; width:640px">
       <div class="kicker rv left">تحليل النظام</div>
       <h2 class="t s rv up" style="--d:.15s">مخطط حالات الاستخدام</h2>
-      <p class="note rv up" style="--d:.3s; margin-top:10px; font-size:26px">الوظائف المتقاربة مجمعة تحت حالات «إدارة …» لتقليل الخطوط.</p>
+      <p class="note rv up" style="--d:.3s; margin-top:10px; font-size:26px">الوظائف المتقاربة مجمعة في حالات مختصرة، ولكل دور ما يتيحه الكود فعلاً.</p>
     </div>
     <div class="side-notes" style="right:120px; top:470px; width:640px">
-      <div class="sn rv left" style="--d:.9s"><div class="big num">3</div><div><h4>ممثلون</h4><p>المستهلك، «الصيدلي / المندوب»، المدير</p></div></div>
-      <div class="sn rv left" style="--d:1.05s"><div class="big"><i data-i="up"></i></div><div><h4>علاقة التعميم</h4><p>«الصيدلي / المندوب» يرث حالات المستهلك ويضيف السلة وأسعار الجملة</p></div></div>
-      <div class="sn rv left" style="--d:1.2s"><div class="big num">12</div><div><h4>حالة استخدام</h4><p>7 للمستخدمين و5 للمدير</p></div></div>
+      <div class="sn rv left" style="--d:.9s"><div class="big num">5</div><div><h4>أدوار فعلية</h4><p>المستهلك، الصيدلي، المندوب، الموظف، المدير</p></div></div>
+      <div class="sn rv left" style="--d:1.05s"><div class="big"><i data-i="up"></i></div><div><h4>علاقة التعميم</h4><p>العميل المهني يرث المستهلك، والمدير يرث الموظف</p></div></div>
+      <div class="sn rv left" style="--d:1.2s"><div class="big num">18</div><div><h4>حالة استخدام</h4><p>منها 5 خاصة بالمدير (باللون البرتقالي)</p></div></div>
     </div>
-    <div class="paper tilt rv zoom zoomable" style="left:150px; top:110px; width:960px; height:870px; --pry:10deg; --d:.4s">
-      <img src="assets/diagrams/backup_usecase_level0.png" alt="مخطط حالات الاستخدام">
+    <div class="paper tilt rv zoom zoomable" style="left:100px; top:170px; width:1050px; height:763px; --pry:10deg; --d:.4s">
+      <img src="assets/diagrams/uc_main.png" alt="مخطط حالات الاستخدام">
     </div>
   </section>
 
@@ -267,24 +289,37 @@
     <div class="kicker rv left">التصميم</div>
     <h2 class="t rv up" style="--d:.15s">دورة حياة <span class="hl">الطلب</span></h2>
     <div class="sm">
-      <svg viewBox="0 0 1720 640" width="1720" height="640">
-        <path class="flow draw" style="--len:120; --d:.9s" d="M1400 120 L1320 120"/>
-        <path class="flow draw" style="--len:120; --d:1.1s" d="M1020 120 L940 120"/>
-        <path class="flow draw" style="--len:120; --d:1.3s" d="M640 120 L560 120"/>
-        <path class="flow draw" style="--len:240; --d:1.5s" d="M410 195 L410 395"/>
-        <path class="flow bad draw" style="--len:240; --d:1.8s" d="M1550 195 L1550 395"/>
-        <path class="flow dim draw" style="--len:520; --d:2.0s" d="M1470 195 L1080 425"/>
-        <path class="flow dim draw" style="--len:330; --d:2.1s" d="M1170 195 L1020 395"/>
-        <path class="flow dim draw" style="--len:330; --d:2.2s" d="M790 195 L930 395"/>
-        <g fill="#ff5a1f"><path d="M1320 120 l14 -8 v16z"/><path d="M940 120 l14 -8 v16z"/><path d="M560 120 l14 -8 v16z"/><path d="M410 395 l-8 -14 h16z"/></g>
-        <circle class="pulse" r="8"><animateMotion dur="5s" repeatCount="indefinite" path="M1550 120 L410 120 L410 470"/></circle>
-        <text class="elabel o" x="1360" y="14" text-anchor="middle">قبول + حجز المخزون</text>
-        <text class="elabel" x="980" y="14" text-anchor="middle">بدء التجهيز</text>
-        <text class="elabel" x="600" y="14" text-anchor="middle">جاهز</text>
-        <text class="elabel o" x="420" y="300" text-anchor="start" transform="translate(-30 0)">تأكيد الاستلام</text>
-        <text class="elabel" x="1575" y="300" text-anchor="end" transform="translate(-40 0)" style="fill:#ff8b8d">رفض مع السبب</text>
-        <text class="elabel" x="1230" y="330" text-anchor="middle" style="fill:#bbb">إلغاء من العميل</text>
-        <text class="elabel" x="860" y="330" text-anchor="middle" style="fill:#bbb">إلغاء إداري + تحرير المخزون</text>
+      <svg viewBox="0 0 1720 600" width="1720" height="600">
+        <defs>
+          <marker id="ah-dim" viewBox="0 0 12 12" refX="11" refY="6" markerWidth="12" markerHeight="12" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0 L12 6 L0 12z" fill="rgba(255,255,255,.6)"/></marker>
+        </defs>
+        <!-- main path -->
+        <path class="flow draw" style="--len:80; --d:.9s" d="M1405 120 L1329 120"/>
+        <path class="flow draw" style="--len:80; --d:1.1s" d="M1025 120 L949 120"/>
+        <path class="flow draw" style="--len:80; --d:1.3s" d="M645 120 L569 120"/>
+        <path class="flow draw" style="--len:200; --d:1.5s" d="M410 190 L410 386"/>
+        <g fill="#ff5a1f"><path d="M1315 120 l14 -8 v16z"/><path d="M935 120 l14 -8 v16z"/><path d="M555 120 l14 -8 v16z"/><path d="M410 400 l-8 -14 h16z"/></g>
+        <!-- rejection -->
+        <path class="flow bad draw" style="--len:200; --d:1.8s" d="M1550 190 L1550 386"/>
+        <path d="M1550 400 l-8 -14 h16z" fill="#e3262b"/>
+        <!-- cancellations (end exactly on the top edge of «ملغي») -->
+        <path class="flow dim draw" style="--len:450; --d:2.0s" marker-end="url(#ah-dim)" d="M1480 190 L1090 400"/>
+        <path class="flow dim draw" style="--len:260; --d:2.1s" marker-end="url(#ah-dim)" d="M1150 190 L1010 400"/>
+        <path class="flow dim draw" style="--len:260; --d:2.2s" marker-end="url(#ah-dim)" d="M810 190 L950 400"/>
+        <!-- moving pulses -->
+        <circle class="pulse" r="8"><animateMotion dur="5s" repeatCount="indefinite" path="M1550 120 L410 120 L410 400"/></circle>
+        <circle class="pulse bad" r="6"><animateMotion dur="2.6s" begin="1s" repeatCount="indefinite" path="M1550 190 L1550 400"/></circle>
+        <circle class="pulse dim" r="5"><animateMotion dur="3.2s" begin=".4s" repeatCount="indefinite" path="M1480 190 L1090 400"/></circle>
+        <circle class="pulse dim" r="5"><animateMotion dur="2.4s" begin="1.2s" repeatCount="indefinite" path="M1150 190 L1010 400"/></circle>
+        <circle class="pulse dim" r="5"><animateMotion dur="2.4s" begin="2s" repeatCount="indefinite" path="M810 190 L950 400"/></circle>
+        <!-- labels -->
+        <text class="elabel o" x="1360" y="22" text-anchor="middle">قبول + حجز المخزون</text>
+        <text class="elabel" x="980" y="22" text-anchor="middle">بدء التجهيز</text>
+        <text class="elabel" x="600" y="22" text-anchor="middle">جاهز</text>
+        <text class="elabel o" x="426" y="300" text-anchor="end">تأكيد الاستلام</text>
+        <text class="elabel" x="1566" y="300" text-anchor="end" style="fill:#ff8b8d">رفض مع السبب</text>
+        <text class="elabel" x="1380" y="318" text-anchor="end" style="fill:#c9c4bf">إلغاء من العميل</text>
+        <text class="elabel" x="980" y="290" text-anchor="middle" style="fill:#c9c4bf"><tspan x="980">إلغاء من الإدارة</tspan><tspan x="980" dy="26">+ تحرير المخزون</tspan></text>
       </svg>
       <div class="st glass rv zoom" style="left:1550px; top:120px; --d:.4s"><b>بانتظار المراجعة</b><span class="en">pending</span></div>
       <div class="st glass rv zoom" style="left:1170px; top:120px; --d:.55s"><b>مقبول</b><span class="en">accepted</span><span class="act">المخزون محجوز</span></div>
@@ -294,7 +329,7 @@
       <div class="st glass bad rv zoom" style="left:1550px; top:470px; --d:1.8s"><b>مرفوض</b><span class="en">rejected</span></div>
       <div class="st glass rv zoom" style="left:980px; top:470px; --d:2.0s"><b>ملغي</b><span class="en">cancelled</span></div>
     </div>
-    <div class="note rv up" style="position:absolute; left:120px; bottom:118px; --d:2.4s">طلب التعديل يُسجَّل ويُعرض للإدارة دون تغيير حالة الطلب.</div>
+    <div class="note rv up" style="position:absolute; left:120px; bottom:118px; --d:2.4s">ينفّذ الموظف والمدير إجراءات الطلب · طلب التعديل يُسجَّل دون تغيير حالة الطلب.</div>
   </section>
 
   <!-- ============================================================ 15 DATABASE -->
@@ -303,10 +338,9 @@
     <h2 class="t rv up" style="--d:.15s"><span class="en">Cloud Firestore</span> + <span class="hl">قواعد الأمان</span></h2>
     <div class="ring3d rv zoom" style="--d:.3s"></div>
     <div class="core rv near" style="--d:.35s">
-      <div class="cyl">
-        <div class="cap b"></div><div class="body"></div>
-        <div class="band" style="top:130px"></div><div class="band" style="top:210px"></div>
-        <div class="cap t"></div>
+      <div class="fs-logo">
+        <img src="assets/brand/firestore.png" alt="Cloud Firestore" style="width:210px; height:210px; object-fit:contain; filter:drop-shadow(0 10px 24px rgba(255,160,0,.35))">
+        <div class="fs-name en">Cloud Firestore</div>
         <div class="lock"><i data-i="lock"></i></div>
       </div>
       <div class="cap-lbl"><b>قاعدة غير علائقية</b><span>مجموعات ← وثائق ← معرّفات</span></div>
@@ -315,13 +349,13 @@
       <div class="coll glass rv left" style="--d:.5s"><div class="cn">users</div><div class="ca">ملف المستخدم والدور وحالة الحساب — <b>يقرأ ملفه فقط</b></div></div>
       <div class="coll glass rv left" style="--d:.58s"><div class="cn">registrationRequests</div><div class="ca">البيانات المهنية وطلب الاعتماد — <b>صاحبه والإدارة</b></div></div>
       <div class="coll glass rv left" style="--d:.66s"><div class="cn">products / productUnits</div><div class="ca">المنتجات ووحدات البيع — <b>الكتابة عبر الخادم فقط</b></div></div>
-      <div class="coll glass rv left" style="--d:.74s"><div class="cn">retailPrices / wholesalePrices</div><div class="ca">الأسعار — <b>الجملة للمهنيين، ولا يقرؤها المستهلك</b></div></div>
-      <div class="coll glass rv left" style="--d:.82s"><div class="cn">inventory</div><div class="ca">الموجود والمحجوز — <b>التعديل عبر الخادم</b></div></div>
+      <div class="coll glass rv left" style="--d:.74s"><div class="cn">retailPrices / wholesalePrices</div><div class="ca">الأسعار — <b>للمهنيين والموظف والمدير، ولا يقرؤها المستهلك</b></div></div>
+      <div class="coll glass rv left" style="--d:.82s"><div class="cn">inventory</div><div class="ca">الموجود والمحجوز — <b>قراءة للمهنيين والطاقم، والتعديل عبر الخادم</b></div></div>
       <div class="coll glass rv left" style="--d:.90s"><div class="cn">productProfitMargins</div><div class="ca">نسبة الربح — <b>مندوب العمولة والإدارة</b></div></div>
       <div class="coll glass rv left" style="--d:.98s"><div class="cn">orders</div><div class="ca">الطلب وأسطره وحالته — <b>عبر الخادم الوسيط فقط</b></div></div>
       <div class="coll glass rv left" style="--d:1.06s"><div class="cn">orderModificationRequests</div><div class="ca">طلبات التعديل — <b>عبر الخادم الوسيط فقط</b></div></div>
       <div class="coll glass rv left" style="--d:1.14s"><div class="cn">invoices</div><div class="ca">سجل الفاتورة عند الاستلام — <b>عبر الخادم فقط</b></div></div>
-      <div class="coll glass rv left" style="--d:1.22s"><div class="cn">userNotifications / adminNotifications</div><div class="ca">الإشعارات ورموز الأجهزة — <b>عبر الخادم فقط</b></div></div>
+      <div class="coll glass rv left" style="--d:1.22s"><div class="cn">userNotifications / adminNotifications / notificationDevices</div><div class="ca">الإشعارات ورموز الأجهزة — <b>عبر الخادم فقط</b></div></div>
     </div>
   </section>
 
@@ -329,32 +363,8 @@
   <section class="slide s-arch" data-bg="deep" data-soft="1" data-sec="المعمارية والتقنيات">
     <div class="kicker rv left">معمارية النظام</div>
     <h2 class="t rv up" style="--d:.15s">معمارية <span class="hl">متعددة الطبقات</span> مع خادم وسيط موثوق</h2>
-    <div class="arch">
-      <svg viewBox="0 0 1720 700" width="1720" height="700">
-        <path class="flow draw" style="--len:1000; --d:1.0s" d="M1240 330 C 900 330, 800 64, 520 64"/>
-        <path class="flow draw" style="--len:800; --d:1.2s" d="M1240 360 C 900 360, 800 244, 520 244"/>
-        <path class="flow draw" style="--len:800; --d:1.4s" d="M1240 390 C 900 390, 800 444, 520 444"/>
-        <path class="flow dim draw" style="--len:80; --d:1.6s" d="M260 380 L260 308"/>
-        <path class="flow dim draw" style="--len:80; --d:1.7s" d="M260 508 L260 560"/>
-        <path class="flow ants" style="stroke:#ff8a3d; stroke-width:2.5" d="M520 624 C 900 624, 950 430, 1240 430"/>
-        <path class="flow dim" d="M1460 230 L1460 290"/>
-        <path class="flow dim" d="M1460 430 L1460 490"/>
-        <circle class="pulse" r="7"><animateMotion dur="3s" repeatCount="indefinite" path="M1240 390 C 900 390, 800 444, 520 444"/></circle>
-        <circle class="pulse" r="7"><animateMotion dur="3s" begin="1s" repeatCount="indefinite" path="M1240 330 C 900 330, 800 64, 520 64"/></circle>
-        <circle class="pulse" r="7"><animateMotion dur="3s" begin="2s" repeatCount="indefinite" path="M1240 360 C 900 360, 800 244, 520 244"/></circle>
-        <text class="elabel" x="275" y="350" text-anchor="end" style="font-size:18px">REST</text>
-        <text class="elabel" x="275" y="540" text-anchor="end" style="font-size:18px">إرسال</text>
-      </svg>
-      <div class="dev rv right" style="--d:.4s">
-        <div class="hd"><i data-i="phone" class="or"></i>جهاز المستخدم — تطبيق <span class="en">Flutter</span></div>
-      </div>
-      <div class="lyr glass rv up" style="right:40px; width:440px; top:90px; --d:.55s"><div class="icobox"><i data-i="layers"></i></div><div><h4>طبقة العرض</h4><p>الشاشات والعناصر المرئية</p></div></div>
-      <div class="lyr glass rv up" style="right:40px; width:440px; top:290px; --d:.65s; border-color:rgba(255,90,31,.6)"><div class="icobox"><i data-i="code"></i></div><div><h4>التطبيق والبيانات</h4><p>المتحكمات والمستودعات وواجهات الاتصال</p></div></div>
-      <div class="lyr glass rv up" style="right:40px; width:440px; top:490px; --d:.75s"><div class="icobox"><i data-i="db"></i></div><div><h4><span class="en">SQLite</span></h4><p>نسخة محلية من الكتالوج العام</p></div></div>
-      <div class="cloud glass rv left" style="top:0; --d:.8s"><div class="icobox"><i data-i="key"></i></div><div><h4><span class="en">Firebase Authentication</span></h4><p>تسجيل الدخول ← رمز التعريف</p></div></div>
-      <div class="cloud glass rv left" style="top:180px; --d:.9s"><div class="icobox"><i data-i="db"></i></div><div><h4><span class="en">Cloud Firestore</span></h4><p>الكتالوج والأسعار والملف الشخصي</p></div></div>
-      <div class="cloud glass hero rv left" style="top:380px; --d:1.0s"><div class="icobox"><i data-i="server"></i></div><div><h4><span class="en">Cloudflare Worker</span></h4><p>الطلبات وإجراءات الإدارة برمز <span class="en">Bearer</span></p></div></div>
-      <div class="cloud glass rv left" style="top:560px; --d:1.1s"><div class="icobox"><i data-i="bell"></i></div><div><h4><span class="en">Firebase Cloud Messaging</span></h4><p>إشعار فوري إلى التطبيق</p></div></div>
+    <div class="paper rv zoom zoomable" style="left:405px; top:262px; width:1110px; height:700px; --d:.4s">
+      <img src="assets/diagrams/arch_system.png" alt="معمارية النظام">
     </div>
   </section>
 
@@ -381,7 +391,7 @@
     <div class="chapter-title">
       <div class="bign rv blur" style="--d:.2s">05</div>
       <h2 class="t rv up" style="--d:.4s">واجهات<br><span class="hl">التطبيق</span></h2>
-      <p class="rv up" style="--d:.6s">لقطات حقيقية من التطبيق أثناء تشغيله على محاكي <span class="en">Android</span> ببيانات تجريبية مطابقة لكتالوج الشركة.</p>
+      <p class="rv up" style="--d:.6s">لقطات حقيقية من التطبيق على محاكي <span class="en">Android</span> ببيانات تجريبية مطابقة لكتالوج الشركة، وقد جُرّب التطبيق أيضاً على جهازين حقيقيين.</p>
     </div>
     <div class="phone rv near" data-screens="02_login" style="left:120px; top:250px; --w:250px; --ry:28deg; --rx:6deg; --rz:-4deg; --d:.6s"></div>
     <div class="phone rv near" data-screens="06_home_pharmacist" style="left:400px; top:170px; --w:290px; --ry:8deg; --rx:4deg; --d:.4s"></div>
@@ -479,14 +489,14 @@
 
   <!-- ============================================================ 24 ASSISTANT -->
   <section class="slide s-ai" data-bg="close" data-soft="1" data-sec="واجهات التطبيق">
-    <div class="kicker rv left">الاستشارات التجميلية</div>
+    <div class="kicker rv left">المساعد الذكي والتعرف بالصورة</div>
     <h2 class="t s rv up" style="--d:.15s">مساعد ألفا الذكي… <span class="hl">إرشاد لا تشخيص</span></h2>
-    <div class="phone rv near" data-screens="23a_assistant_start" data-tag="بدء الاستشارة|نوع البشرة وهدف العناية" style="left:110px; top:300px; --w:230px; --ry:24deg; --rx:5deg; --d:.6s"></div>
-    <div class="phone sway rv near" data-screens="23c_assistant_result" data-tag="النتيجة|منتجات من الكتالوج + تنويه" style="left:400px; top:230px; --w:270px; --ry:0deg; --rx:4deg; --d:.4s"></div>
+    <div class="phone rv near" data-screens="23a_assistant_start" data-tag="سؤال عن منتج|إجابة من الكتالوج" style="left:110px; top:300px; --w:230px; --ry:24deg; --rx:5deg; --d:.6s"></div>
+    <div class="phone sway rv near" data-screens="23c_assistant_result" data-tag="التعرف بالصورة|منتج موجود وبدائل" style="left:400px; top:230px; --w:270px; --ry:0deg; --rx:4deg; --d:.4s"></div>
     <div class="phone rv near" data-screens="24_assistant_price_safety" data-tag="الأمان|رفض سؤال الجرعة" style="left:730px; top:300px; --w:230px; --ry:-24deg; --rx:5deg; --d:.8s"></div>
     <div style="position:absolute; right:120px; top:330px; width:640px; display:flex; flex-direction:column; gap:20px">
       <div class="fbox glass rv left" style="position:relative; --d:.6s"><h4><i data-i="grid"></i>يجيب من الكتالوج المعتمد</h4><p>مع ذكر المصادر، وسعر الجملة للحسابات المهنية فقط.</p></div>
-      <div class="fbox glass okb rv left" style="position:relative; --d:.8s"><h4><i data-i="sparkle"></i>استشارة تجميلية إرشادية</h4><p>نوع البشرة ← هدف العناية ← منتجات مع تنويه تثقيفي.</p></div>
+      <div class="fbox glass okb rv left" style="position:relative; --d:.8s"><h4><i data-i="sparkle"></i>التعرف على المنتج بالصورة</h4><p>يقرأ العبوة على الجهاز ويطابقها مع الكتالوج، والمطابقة المحتملة تحتاج مراجعة صيدلي.</p></div>
       <div class="fbox glass warn rv left" style="position:relative; --d:1.0s"><h4><i data-i="alert"></i>يرفض الأسئلة الطبية</h4><p>لا تشخيص ولا جرعات، ويوجّه إلى مختص صحي.</p></div>
     </div>
   </section>
@@ -509,21 +519,69 @@
     </div>
   </section>
 
+  <!-- ============================================================ 26 WEB / PWA DEVICES -->
+  <section class="slide s-web" data-bg="left" data-soft="1" data-sec="واجهات التطبيق">
+    <div class="kicker rv left">نسخة الويب · <span class="en">PWA</span></div>
+    <h2 class="t s rv up" style="--d:.15s">التطبيق نفسه… على <span class="hl en">iPhone</span> و<span class="hl en">iPad</span> والحاسوب</h2>
+    <div class="dev lap rv near" style="left:60px; top:350px; width:660px; --d:.4s"><div class="scr"><img src="assets/screens/web_11_desktop_admin_orders.jpg" alt=""></div><div class="base"></div><div class="ph-tag">الحاسوب<small>إدارة الطلبات في إطار وسطي</small></div></div>
+    <div class="dev tab rv near" style="left:790px; top:360px; width:300px; --d:.6s"><div class="scr"><img src="assets/screens/web_09_ipad_admin_dashboard.jpg" alt=""></div><div class="ph-tag"><span class="en">iPad</span><small>لوحة الإدارة</small></div></div>
+    <div class="phone sway rv near" data-screens="web_01_login_live_site,web_03_catalog,web_06_details_pharmacist_price,web_07_cart,web_08_order_sent" data-int="2600" data-tag="iPhone|من المتصفح أو الشاشة الرئيسية" style="left:1130px; top:300px; --w:210px; --ry:-14deg; --rx:4deg; --d:.8s"></div>
+    <div class="side">
+      <div class="note rv left" style="--d:.9s">رابط واحد لجميع الأجهزة، من الكود نفسه</div>
+      <div class="url glass rv left" style="--d:1.0s"><i data-i="globe"></i>alpha-international-29557.web.app</div>
+      <span class="chip o rv left" style="--d:1.1s"><i data-i="user"></i><span>الحسابات والصلاحيات والبيانات نفسها</span></span>
+      <span class="chip rv left" style="--d:1.2s"><i data-i="phone"></i><span>تُضاف إلى الشاشة الرئيسية كتطبيق مستقل</span></span>
+      <span class="chip rv left" style="--d:1.3s"><i data-i="server"></i><span>منشورة على <span class="en">Firebase Hosting</span> المجاني</span></span>
+      <span class="chip rv left" style="--d:1.4s"><i data-i="lock"></i><span>لا تُخزَّن الأسعار أو بيانات المستخدم في ذاكرة الموقع</span></span>
+      <span class="chip rv left" style="--d:1.5s"><i data-i="shield"></i><span>دون تغيير تطبيق <span class="en">Android</span> أو قواعد الأمان أو الخادم</span></span>
+    </div>
+  </section>
+
+  <!-- ============================================================ 27 WEB / PWA SCOPE -->
+  <section class="slide s-fut s-webfx" data-bg="top" data-soft="1" data-sec="واجهات التطبيق">
+    <div class="kicker rv left">نسخة الويب · <span class="en">PWA</span></div>
+    <h2 class="t s rv up" style="--d:.15s">ما يعمل في المتصفح… و<span class="hl">ما يبقى للتطبيق</span></h2>
+    <div class="cols2">
+      <div class="col glass rv right" style="--d:.35s">
+        <h3><i data-i="check" class="or"></i>يعمل على الويب</h3>
+        <ul>
+          <li>الدخول بالحسابات نفسها والتوجيه حسب الدور</li>
+          <li>الكتالوج والبحث، وحجب الأسعار عن المستهلك</li>
+          <li>سعر الجملة والسلة وإرسال الطلبات ومتابعتها</li>
+          <li>لوحة الإدارة: الطلبات والحسابات والمخزون وتقارير <span class="en">PDF</span></li>
+          <li>تصميم متجاوب يراعي حواف الشاشة في <span class="en">iPhone</span></li>
+          <li class="ai">في <span class="en">Safari</span>: مشاركة ← «إضافة إلى الشاشة الرئيسية»</li>
+        </ul>
+      </div>
+      <div class="col glass lim rv left" style="--d:.5s">
+        <h3><i data-i="alert" class="mute"></i>حدود نسخة الويب</h3>
+        <ul>
+          <li>التعرف على المنتج بالصورة غير متاح (يعمل على الجهاز فقط)، وتظهر رسالة توضيحية</li>
+          <li>لا إشعارات <span class="en">Push</span>؛ الإشعارات داخل التطبيق فقط</li>
+          <li>اختُبرت في <span class="en">Chrome</span> بمقاسات <span class="en">iPhone</span> و<span class="en">iPad</span> والحاسوب، ولم تُختبر بعد على أجهزة <span class="en">Apple</span> حقيقية</li>
+          <li>خطة <span class="en">Hosting</span> المجانية: <span class="num">10</span> GB تخزين و<span class="num">10</span> GB نقل شهرياً</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
   <!-- ============================================================ 26 SEQUENCE -->
-  <section class="slide s-seq" data-bg="dark" data-sec="آلية العمل">
+  <section class="slide s-seq" data-bg="dark" data-soft="2" data-sec="آلية العمل">
     <div class="kicker rv left">آلية عمل النظام</div>
     <h2 class="t s rv up" style="--d:.15s">ماذا يحدث عند <span class="hl">إرسال طلب</span>؟</h2>
     <div class="seq">
-      <div class="lane rv down" style="left:1470px; --d:.3s"><div class="lh glass"><b>التطبيق</b><span class="en">Flutter</span></div><div class="ll"></div></div>
-      <div class="lane rv down" style="left:860px; --d:.4s"><div class="lh glass" style="border-color:rgba(255,90,31,.7)"><b>الخادم الوسيط</b><span class="en">Cloudflare Worker</span></div><div class="ll"></div></div>
-      <div class="lane rv down" style="left:250px; --d:.5s"><div class="lh glass"><b>قاعدة البيانات</b><span class="en">Cloud Firestore</span></div><div class="ll"></div></div>
+      <!-- lifeline centres: app 1570 · worker 860 · database 150 (lane left = centre − 150) -->
+      <div class="lane rv down" style="left:1420px; --d:.3s"><div class="lh glass"><b>التطبيق</b><span class="en">Flutter</span></div><div class="ll"></div></div>
+      <div class="lane rv down" style="left:710px; --d:.4s"><div class="lh glass" style="border-color:rgba(255,90,31,.7)"><b>الخادم الوسيط</b><span class="en">Cloudflare Worker</span></div><div class="ll"></div></div>
+      <div class="lane rv down" style="left:0px; --d:.5s"><div class="lh glass"><b>قاعدة البيانات</b><span class="en">Cloud Firestore</span></div><div class="ll"></div></div>
+      <div class="actbar rv up" style="left:851px; top:178px; height:452px; --d:.8s"></div>
 
-      <div class="msg rtl" style="left:860px; width:610px; top:190px; --d:.9s"><div class="ln" style="left:0; right:0"></div><div class="mt" style="left:0; right:0"><span class="k">1</span>إرسال الطلب + رمز الدخول</div></div>
-      <div class="selfbox rv zoom" style="left:910px; top:240px; --d:1.5s"><span class="num or">2</span>&nbsp; التحقق من الرمز والدور</div>
-      <div class="msg rtl" style="left:250px; width:610px; top:350px; --d:1.9s"><div class="ln" style="left:0; right:0"></div><div class="mt" style="left:0; right:0"><span class="k">3</span>قراءة الأسعار والمخزون</div></div>
-      <div class="selfbox rv zoom" style="left:910px; top:400px; --d:2.5s"><span class="num or">4</span>&nbsp; حساب الإجمالي</div>
-      <div class="msg rtl" style="left:250px; width:610px; top:510px; --d:2.9s"><div class="ln" style="left:0; right:0"></div><div class="mt" style="left:0; right:0"><span class="k">5</span>إنشاء الطلب <span class="en">pending</span> + إشعار الإدارة</div></div>
-      <div class="msg ltr ret" style="left:860px; width:610px; top:610px; --d:3.5s"><div class="ln" style="left:0; right:0"></div><div class="mt" style="left:0; right:0"><span class="k">6</span>رقم الطلب والإجمالي ← شاشة النجاح</div></div>
+      <div class="msg rtl" style="left:860px; width:710px; top:180px; --d:.9s"><div class="ln" style="left:0; right:0"></div><div class="mt" style="left:0; right:0"><span class="k">1</span>إرسال الطلب + رمز الدخول + <span class="en">clientRequestId</span></div></div>
+      <div class="selfbox rv zoom" style="left:680px; width:360px; top:228px; --d:1.4s"><span class="k">2</span>التحقق من الرمز والدور والحالة</div>
+      <div class="msg rtl" style="left:150px; width:710px; top:350px; --d:1.9s"><div class="ln" style="left:0; right:0"></div><div class="mt" style="left:0; right:0"><span class="k">3</span>قراءة الأسعار والمخزون</div></div>
+      <div class="selfbox rv zoom" style="left:680px; width:360px; top:390px; --d:2.4s"><span class="k">4</span>حساب الإجمالي من أسعار الخادم</div>
+      <div class="msg rtl" style="left:150px; width:710px; top:512px; --d:2.9s"><div class="ln" style="left:0; right:0"></div><div class="mt" style="left:0; right:0"><span class="k">5</span>إنشاء الطلب <span class="en">pending</span> + إشعار الإدارة</div></div>
+      <div class="msg ltr ret" style="left:860px; width:710px; top:615px; --d:3.4s"><div class="ln" style="left:0; right:0"></div><div class="mt" style="left:0; right:0"><span class="k">6</span>رقم الطلب والإجمالي ← شاشة النجاح</div></div>
     </div>
   </section>
 
@@ -532,15 +590,16 @@
     <div class="kicker rv left">اختبار النظام</div>
     <h2 class="t rv up" style="--d:.15s">نتائج <span class="hl">فعلية</span> من التشغيل</h2>
     <div class="meters">
-      <div class="meter glass rv flip" style="--d:.3s"><div class="ringwrap"><svg viewBox="0 0 220 220"><circle class="trk2" cx="110" cy="110" r="95"/><circle class="val" cx="110" cy="110" r="95" data-p="1" style="--d:.6s"/></svg><div class="center"><b><span class="count" data-to="95">95</span><small>/95</small></b></div></div><h4>اختبارات Flutter</h4><p>وحدات وواجهات — نجحت جميعها</p></div>
-      <div class="meter glass rv flip" style="--d:.45s"><div class="ringwrap"><svg viewBox="0 0 220 220"><circle class="trk2" cx="110" cy="110" r="95"/><circle class="val" cx="110" cy="110" r="95" data-p="0.984" style="--d:.75s"/></svg><div class="center"><b><span class="count" data-to="63">63</span><small>/64</small></b></div></div><h4>الخادم الوسيط</h4><p>نجاح 63 وتخطي اختبار واحد</p></div>
-      <div class="meter glass rv flip" style="--d:.6s"><div class="ringwrap"><svg viewBox="0 0 220 220"><circle class="trk2" cx="110" cy="110" r="95"/><circle class="val" cx="110" cy="110" r="95" data-p="1" style="--d:.9s"/></svg><div class="center"><b><span class="count" data-to="5">5</span><small>/5</small></b></div></div><h4>قواعد الأمان</h4><p>على محاكي <span class="en">Firestore</span></p></div>
-      <div class="meter glass rv flip" style="--d:.75s"><div class="ringwrap"><svg viewBox="0 0 220 220"><circle class="trk2" cx="110" cy="110" r="95"/><circle class="val" cx="110" cy="110" r="95" data-p="1" style="--d:1.05s"/></svg><div class="center"><b><span class="count" data-to="19">19</span><small>/19</small></b></div></div><h4>حالات اختبار موثقة</h4><p>صندوق أسود، تكامل، أمان</p></div>
+      <div class="meter glass rv flip" style="--d:.3s"><div class="ringwrap"><svg viewBox="0 0 220 220"><circle class="trk2" cx="110" cy="110" r="95"/><circle class="val" cx="110" cy="110" r="95" data-p="1" style="--d:.6s"/></svg><div class="center"><b><span class="count" data-to="152">152</span><small>/152</small></b></div></div><h4>اختبارات Flutter</h4><p>وحدات وواجهات — نجحت جميعها</p></div>
+      <div class="meter glass rv flip" style="--d:.45s"><div class="ringwrap"><svg viewBox="0 0 220 220"><circle class="trk2" cx="110" cy="110" r="95"/><circle class="val" cx="110" cy="110" r="95" data-p="0.988" style="--d:.75s"/></svg><div class="center"><b><span class="count" data-to="85">85</span><small>/86</small></b></div></div><h4>الخادم الوسيط</h4><p>نجاح 85 وتخطي اختبار واحد</p></div>
+      <div class="meter glass rv flip" style="--d:.6s"><div class="ringwrap"><svg viewBox="0 0 220 220"><circle class="trk2" cx="110" cy="110" r="95"/><circle class="val" cx="110" cy="110" r="95" data-p="1" style="--d:.9s"/></svg><div class="center"><b><span class="count" data-to="13">13</span><small>/13</small></b></div></div><h4>قواعد الأمان</h4><p>5 للحسابات + 8 لحماية الأسعار</p></div>
+      <div class="meter glass rv flip" style="--d:.75s"><div class="ringwrap"><svg viewBox="0 0 220 220"><circle class="trk2" cx="110" cy="110" r="95"/><circle class="val" cx="110" cy="110" r="95" data-p="1" style="--d:1.05s"/></svg><div class="center"><b><span class="count" data-to="23">23</span><small>/23</small></b></div></div><h4>فحوص واجهات الخادم</h4><p>الحسابات والصلاحيات والاستعادة</p></div>
     </div>
     <div class="honest">
-      <span class="chip o rv up" style="--d:1.4s"><i data-i="check"></i>اختبار تكاملي كامل على محاكي <span class="en">Android</span> مع محاكيات <span class="en">Firebase</span></span>
+      <span class="chip o rv up" style="--d:1.4s"><i data-i="check"></i>اختبار تكامل آلي على محاكي <span class="en">Android</span> مع محاكيات <span class="en">Firebase</span></span>
       <span class="chip rv up" style="--d:1.5s"><i data-i="clock"></i>لم تُجرَ قياسات أداء رقمية</span>
-      <span class="chip rv up" style="--d:1.6s"><i data-i="phone"></i>لم يُختبر على أجهزة حقيقية أو بيئة الإنتاج</span>
+      <span class="chip rv up" style="--d:1.6s"><i data-i="phone"></i>اختُبر على جهازين حقيقيين: التثبيت والدخول والكتالوج والصور · الميزات الأحدث على المحاكي</span>
+      <span class="chip rv up" style="--d:1.7s"><i data-i="globe"></i>نسخة الويب: <span class="en">Chrome</span> بمقاسات <span class="en">iPhone</span> و<span class="en">iPad</span> والحاسوب · لم تُختبر على أجهزة <span class="en">Apple</span> حقيقية</span>
     </div>
   </section>
 
@@ -585,6 +644,9 @@
       <div class="res glass rv left" style="--d:.88s"><div class="ck"><i data-i="check"></i></div>اعتماد الحسابات المهنية ودورة منضبطة لإضافة المنتجات</div>
       <div class="res glass rv left" style="--d:1.0s"><div class="ck"><i data-i="check"></i></div>إشعارات داخل التطبيق وتقارير <span class="en">PDF</span> عربية</div>
       <div class="res glass rv left" style="--d:1.12s"><div class="ck"><i data-i="check"></i></div>مساعد نصي واستشارة تجميلية إرشادية يرفض الأسئلة الطبية</div>
+      <div class="res glass rv left" style="--d:1.24s"><div class="ck"><i data-i="check"></i></div>دور الموظف، واستعادة كلمة المرور، وإدارة الحسابات وإيقافها وحذفها من الخادم</div>
+      <div class="res glass rv left" style="--d:1.36s"><div class="ck"><i data-i="check"></i></div>التعرف على المنتج بصورته، و<span class="num">30</span> صورة رسمية من مواقع المصنّعين</div>
+      <div class="res glass rv left" style="--d:1.48s"><div class="ck"><i data-i="check"></i></div><span>نشر قواعد الأمان والخادم الوسيط ونسخة ويب لـ <span class="en">iPhone</span> و<span class="en">iPad</span> والحاسوب على الخطط المجانية</span></div>
     </div>
   </section>
 
@@ -596,21 +658,23 @@
       <div class="col glass lim rv right" style="--d:.35s">
         <h3><i data-i="alert" class="mute"></i>قيود الإصدار الحالي</h3>
         <ul>
-          <li>لا تتيح واجهة المستهلك إرسال الطلبات</li>
-          <li>الأسعار الخاصة معطلة بقواعد الأمان</li>
-          <li>طلبات التعديل تُسجَّل دون آلية لتطبيقها</li>
-          <li>لا واجهة لربط الصيدلية بمندوب أو إيقاف الحسابات</li>
-          <li>لم يُختبر على أجهزة حقيقية أو بيئة الإنتاج</li>
+          <li>المستهلك يتصفح دون أسعار ولا يرسل طلبات (قرار تصميمي)</li>
+          <li>الأسعار الخاصة معطلة، وطلبات التعديل تُسجَّل دون تطبيق آلي</li>
+          <li>لا واجهة لربط الصيدلية بمندوب محدد</li>
+          <li>التعرف بالصورة يقرأ النص اللاتيني فقط، والشكل الصيدلاني غير مسجل لمعظم المنتجات</li>
+          <li>اختُبر على جهازين حقيقيين؛ والميزات الأحدث على محاكي <span class="en">Android</span></li>
+          <li>نسخة الويب دون تعرّف بالصورة أو إشعارات <span class="en">Push</span>، ولم تُختبر على <span class="en">iPhone</span> حقيقي</li>
+          <li>حدود الخطط المجانية: <span class="num">50</span> ألف قراءة و<span class="num">20</span> ألف كتابة يومياً، وتخزين <span class="num">1</span> GiB، و<span class="num">100</span> ألف طلب يومياً للخادم الوسيط، ولا نسخ احتياطي تلقائي</li>
         </ul>
       </div>
       <div class="col glass rv left" style="--d:.5s">
         <h3><i data-i="up" class="or"></i>التوصيات والأعمال المستقبلية</h3>
         <ul>
-          <li>استكمال معالجة طلبات التعديل وتطبيقها</li>
-          <li>إدارة المستخدمين وتعيين المندوب وتفعيل الأسعار الخاصة</li>
-          <li>استعادة كلمة المرور واختبار الإشعارات على أجهزة حقيقية</li>
-          <li>الدفع الإلكتروني وخدمة التوصيل</li>
-          <li class="ai"><b>ميزة مقترحة غير مكتملة:</b> تحليل صورة المنتج بالكاميرا لاستخراج اسمه ومادته الفعالة واقتراح بديل متوفر</li>
+          <li>الترقية إلى <span class="en">Firebase Blaze</span> و<span class="en">Workers Paid</span> مع تنبيهات الميزانية عند بلوغ نحو <span class="num">70%</span> من أي حد، قبل زيادة عدد المستخدمين</li>
+          <li>اختبار التعرف بالصورة على علب حقيقية، واستكمال صور المصنّع لبقية المنتجات</li>
+          <li>تجربة نسخة الويب على <span class="en">iPhone</span> و<span class="en">iPad</span> حقيقيين، وإضافة إشعارات <span class="en">Web Push</span></li>
+          <li>تطبيق طلبات التعديل، وربط الصيدلية بالمندوب، وتفعيل الأسعار الخاصة</li>
+          <li>الدفع الإلكتروني وخدمة التوصيل وقياسات الأداء</li>
         </ul>
       </div>
     </div>
@@ -635,7 +699,7 @@
 
   <div id="hud">
     <div id="brandmark"><img src="assets/brand/alpha_icon.png" alt=""><b>ALPHA INTERNATIONAL</b></div>
-    <div id="counter"><span class="sec" id="secname"></span> <b id="cur">01</b> / <span id="tot">32</span></div>
+    <div id="counter"><span class="sec" id="secname"></span> <b id="cur">01</b> / <span id="tot">34</span></div>
     <div id="controls">
       <button id="bPrev" title="السابق (←)"><i data-i="arrowL"></i></button>
       <button id="bNext" title="التالي (→ أو المسافة)"><i data-i="arrowR"></i></button>
